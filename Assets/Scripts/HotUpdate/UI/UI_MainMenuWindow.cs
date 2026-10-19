@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.UI;
 
 
-public class UI_MainMenuWindow : UI_WindowBase
+public class UI_MainMenuWindow : UI_CustomWindowBase
 {
     [SerializeField] private Button BtnLogin;
     [SerializeField] private Button BtnRegister;
@@ -15,21 +15,22 @@ public class UI_MainMenuWindow : UI_WindowBase
         {
             UISystem.Show<UI_LoginWindow>();
         });
+        
         BtnRegister.onClick.AddListener(() =>
         {
             UISystem.Show<UI_RegisterWindow>();
         });
+        
         BtnQuit.onClick.AddListener(() =>
         {
             Application.Quit();
         });
+        
         BtnSettings.onClick.AddListener(() =>
         {
             UISystem.Show<UI_GameSettingsWindow>();
         });
-        
-        
     }
-    
+
     
 }

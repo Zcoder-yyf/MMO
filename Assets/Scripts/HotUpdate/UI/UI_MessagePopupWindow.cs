@@ -12,12 +12,12 @@ public class UI_MessagePopupWindow : UI_WindowBase
 
     public void ShowMessageByLocalzaionKey(string localzationKey, Color color)
     {
-        string message = LocalizationSystem.GetContent<LocalizationStringData>(localzationKey, LocalizationSystem.LanguageType).content;
+        string message = LocalizationSystem.GetContent<LocalizationStringData>(localzationKey,
+            LocalizationSystem.LanguageType).content;
         ShowMessage(message, color);
-        
     }
     
-    [Button]
+    
     public void ShowMessage(string message, Color color)
     {
         messageText.text = message;
