@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6319484192722434629}
   - component: {fileID: 6299034039975253778}
   - component: {fileID: 2424277582048361854}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -94,7 +94,7 @@ GameObject:
   - component: {fileID: 1515076806806380646}
   - component: {fileID: 2080852350310004101}
   - component: {fileID: 3672581711101428787}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -179,7 +179,7 @@ GameObject:
   - component: {fileID: 4292088169486481396}
   - component: {fileID: 7153565327952445996}
   - component: {fileID: 395447110219588609}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Shovel
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -307,7 +307,7 @@ GameObject:
   - component: {fileID: 3619247646207345080}
   - component: {fileID: 8084444587844818767}
   - component: {fileID: 1962611233646742554}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -392,7 +392,7 @@ GameObject:
   - component: {fileID: 7132052665454602525}
   - component: {fileID: 1183815264610331725}
   - component: {fileID: 3864565996826878372}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Carrot_1 (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -520,7 +520,7 @@ GameObject:
   - component: {fileID: 6550809303418997707}
   - component: {fileID: 7500962555663277088}
   - component: {fileID: 5231189310298026877}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -603,7 +603,7 @@ GameObject:
   - component: {fileID: 3034168659455565753}
   - component: {fileID: 3442822978923747174}
   - component: {fileID: 6728953293559468636}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -769,7 +769,7 @@ GameObject:
   - component: {fileID: 2590490817574714873}
   - component: {fileID: 6862106518173115346}
   - component: {fileID: 5475838421510448891}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -854,7 +854,7 @@ GameObject:
   - component: {fileID: 2631516049705603791}
   - component: {fileID: 8897725838255975960}
   - component: {fileID: 8514449284922729955}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -989,7 +989,7 @@ GameObject:
   - component: {fileID: 5671564215100782793}
   - component: {fileID: 8177860191211695798}
   - component: {fileID: 7072822342339000975}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1119,7 +1119,7 @@ GameObject:
   - component: {fileID: 7474758978329840209}
   - component: {fileID: 3327738090178538198}
   - component: {fileID: 5245601887298835925}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1252,7 +1252,7 @@ GameObject:
   - component: {fileID: 7982877284706221269}
   - component: {fileID: 3333228907963028974}
   - component: {fileID: 4600140668533030123}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chest_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1335,7 +1335,7 @@ GameObject:
   - component: {fileID: 2582967600642880929}
   - component: {fileID: 6714906388950664660}
   - component: {fileID: 8827652765350328807}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1_LD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1420,7 +1420,7 @@ GameObject:
   - component: {fileID: 4140566232276252514}
   - component: {fileID: 116804169430812074}
   - component: {fileID: 8913620504701256748}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_6 (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -1548,7 +1548,7 @@ GameObject:
   - component: {fileID: 4114243094936319223}
   - component: {fileID: 6652155858324370427}
   - component: {fileID: 5855557943283300351}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1631,7 +1631,7 @@ GameObject:
   - component: {fileID: 4585752471316516195}
   - component: {fileID: 326445558421006019}
   - component: {fileID: 6763882808164955806}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bridge_right_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1716,7 +1716,7 @@ GameObject:
   - component: {fileID: 3330330001232074784}
   - component: {fileID: 2686929690645585347}
   - component: {fileID: 4642813807196148794}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Anvil
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1849,7 +1849,7 @@ GameObject:
   - component: {fileID: 1098021180454337381}
   - component: {fileID: 3714787585935437257}
   - component: {fileID: 4846299437457229431}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1934,7 +1934,7 @@ GameObject:
   - component: {fileID: 6008608144675681862}
   - component: {fileID: 4913594006368059977}
   - component: {fileID: 7909441317562493568}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2062,7 +2062,7 @@ GameObject:
   - component: {fileID: 3576114439401657244}
   - component: {fileID: 8512918774921843115}
   - component: {fileID: 767677849415177876}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Case_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2147,7 +2147,7 @@ GameObject:
   - component: {fileID: 2079985044483348995}
   - component: {fileID: 672830167875939133}
   - component: {fileID: 9151203423220390105}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (3)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -2277,7 +2277,7 @@ GameObject:
   - component: {fileID: 5294625562738147905}
   - component: {fileID: 2218790608110705461}
   - component: {fileID: 8090438401454727519}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2412,7 +2412,7 @@ GameObject:
   - component: {fileID: 8709314938397774333}
   - component: {fileID: 6765029130534812605}
   - component: {fileID: 6477515480648277242}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2545,7 +2545,7 @@ GameObject:
   - component: {fileID: 9122032751091990595}
   - component: {fileID: 8138806177317329782}
   - component: {fileID: 1717012213217301603}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Carrot_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2630,7 +2630,7 @@ GameObject:
   - component: {fileID: 8984987827905074801}
   - component: {fileID: 3948338081348975038}
   - component: {fileID: 2558161263256645122}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2760,7 +2760,7 @@ GameObject:
   - component: {fileID: 81951828452864713}
   - component: {fileID: 6590175627489303345}
   - component: {fileID: 4315271611337991973}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2893,7 +2893,7 @@ GameObject:
   - component: {fileID: 8325310379886186994}
   - component: {fileID: 6481761004568235280}
   - component: {fileID: 934741253591870683}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2976,7 +2976,7 @@ GameObject:
   - component: {fileID: 4658912699125461668}
   - component: {fileID: 8605740739825952186}
   - component: {fileID: 7815024108950072573}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3061,7 +3061,7 @@ GameObject:
   - component: {fileID: 8816368964688938837}
   - component: {fileID: 1337315220525888562}
   - component: {fileID: 4223762935996633258}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Fish (2)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -3191,7 +3191,7 @@ GameObject:
   - component: {fileID: 3417024621352877244}
   - component: {fileID: 4600449807320717210}
   - component: {fileID: 5650531154595694792}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3324,7 +3324,7 @@ GameObject:
   - component: {fileID: 4622340354327345090}
   - component: {fileID: 5391387165968383679}
   - component: {fileID: 7223325571291484020}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3409,7 +3409,7 @@ GameObject:
   - component: {fileID: 8525815638650473352}
   - component: {fileID: 7662740377965265858}
   - component: {fileID: 2468359940279769218}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1 (3)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -3539,7 +3539,7 @@ GameObject:
   - component: {fileID: 4970422205865546646}
   - component: {fileID: 901084540373199453}
   - component: {fileID: 1333717986980423764}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3669,7 +3669,7 @@ GameObject:
   - component: {fileID: 4290645016158977273}
   - component: {fileID: 2752978019692286453}
   - component: {fileID: 3074633038094706861}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (5)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -3797,7 +3797,7 @@ GameObject:
   - component: {fileID: 6154389101787735214}
   - component: {fileID: 1759818420612851477}
   - component: {fileID: 497840280267430399}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3880,7 +3880,7 @@ GameObject:
   - component: {fileID: 5874291022697703146}
   - component: {fileID: 8511811250357935336}
   - component: {fileID: 7556806165420564012}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3965,7 +3965,7 @@ GameObject:
   - component: {fileID: 8984710340814582432}
   - component: {fileID: 7745056632286445996}
   - component: {fileID: 2893697776561344604}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4093,7 +4093,7 @@ GameObject:
   - component: {fileID: 5332845512929381215}
   - component: {fileID: 4962029097358226441}
   - component: {fileID: 5439516468584028843}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4178,7 +4178,7 @@ GameObject:
   - component: {fileID: 5429506240185041512}
   - component: {fileID: 309417541885193625}
   - component: {fileID: 8023122468843317408}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4311,7 +4311,7 @@ GameObject:
   - component: {fileID: 3872884920394716343}
   - component: {fileID: 5975426537996972320}
   - component: {fileID: 4445636570566820933}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_3_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9256,7 +9256,7 @@ GameObject:
   - component: {fileID: 2489999493510726519}
   - component: {fileID: 1393139115083731216}
   - component: {fileID: 977438768735887903}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9341,7 +9341,7 @@ GameObject:
   - component: {fileID: 4921784130806475839}
   - component: {fileID: 5296032983827270603}
   - component: {fileID: 5054736069778384195}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Rack_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9471,7 +9471,7 @@ GameObject:
   - component: {fileID: 5785168859874552308}
   - component: {fileID: 4813445257470285907}
   - component: {fileID: 7312818798993320545}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9601,7 +9601,7 @@ GameObject:
   - component: {fileID: 8297236390805412992}
   - component: {fileID: 6213958805786312357}
   - component: {fileID: 4436836911466661383}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9731,7 +9731,7 @@ GameObject:
   - component: {fileID: 7858306691721479315}
   - component: {fileID: 450066470227268385}
   - component: {fileID: 7793049462714314489}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (2)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -9861,7 +9861,7 @@ GameObject:
   - component: {fileID: 4879454182452641034}
   - component: {fileID: 860908699747374386}
   - component: {fileID: 5286975280907186765}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Rake (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -9989,7 +9989,7 @@ GameObject:
   - component: {fileID: 305073015444284655}
   - component: {fileID: 6265238382781354642}
   - component: {fileID: 1441244808573038775}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10072,7 +10072,7 @@ GameObject:
   - component: {fileID: 5045646455118118830}
   - component: {fileID: 2040839754698894140}
   - component: {fileID: 5033153312025245215}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10155,7 +10155,7 @@ GameObject:
   - component: {fileID: 7382755665223060417}
   - component: {fileID: 9114717688779515230}
   - component: {fileID: 8291487124152486843}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Washtub_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10240,7 +10240,7 @@ GameObject:
   - component: {fileID: 737201979052759235}
   - component: {fileID: 4493364042581741001}
   - component: {fileID: 7384482098644426452}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10373,7 +10373,7 @@ GameObject:
   - component: {fileID: 5912840125695989265}
   - component: {fileID: 8272792089272946251}
   - component: {fileID: 5974333558491309413}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Rack_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10584,7 +10584,7 @@ GameObject:
   - component: {fileID: 2618892232383559726}
   - component: {fileID: 1229997331093649048}
   - component: {fileID: 3412056815561118549}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10807,7 +10807,7 @@ GameObject:
   - component: {fileID: 917076591295502177}
   - component: {fileID: 8568334923225715523}
   - component: {fileID: 7779257608321613332}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Hoe_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10892,7 +10892,7 @@ GameObject:
   - component: {fileID: 2909089429088800076}
   - component: {fileID: 6144760288289636925}
   - component: {fileID: 6064976185847397521}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_2 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11022,7 +11022,7 @@ GameObject:
   - component: {fileID: 7830477209003833717}
   - component: {fileID: 3727377483171846940}
   - component: {fileID: 4264728676238255779}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (6)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -11152,7 +11152,7 @@ GameObject:
   - component: {fileID: 2401260368952369080}
   - component: {fileID: 8814045642288747022}
   - component: {fileID: 2358684545381248104}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Hoe
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -11282,7 +11282,7 @@ GameObject:
   - component: {fileID: 6102517811968514616}
   - component: {fileID: 5395097889269104754}
   - component: {fileID: 8449745933363045090}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_5 (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -11412,7 +11412,7 @@ GameObject:
   - component: {fileID: 83188902865904576}
   - component: {fileID: 6787931971785731770}
   - component: {fileID: 3209437322178600399}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16402,7 +16402,7 @@ GameObject:
   - component: {fileID: 6640291699063122959}
   - component: {fileID: 2138905130679924603}
   - component: {fileID: 3340641602229307270}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16487,7 +16487,7 @@ GameObject:
   - component: {fileID: 451246009964426865}
   - component: {fileID: 8365628574815623206}
   - component: {fileID: 4308982352603739112}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_5
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -16615,7 +16615,7 @@ GameObject:
   - component: {fileID: 4774322606164152809}
   - component: {fileID: 5922342723717539666}
   - component: {fileID: 83495552146799702}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16700,7 +16700,7 @@ GameObject:
   - component: {fileID: 5837499825401080591}
   - component: {fileID: 4734927897040214737}
   - component: {fileID: 3050700302298751572}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Books_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -16825,7 +16825,7 @@ GameObject:
   - component: {fileID: 1092840820435266201}
   - component: {fileID: 5465786923442795727}
   - component: {fileID: 3377351644391303117}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Table_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17098,7 +17098,7 @@ GameObject:
   - component: {fileID: 8842345860457435228}
   - component: {fileID: 748135495155246842}
   - component: {fileID: 2953582609287932431}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17181,7 +17181,7 @@ GameObject:
   - component: {fileID: 8583031803646005842}
   - component: {fileID: 2088946164217097189}
   - component: {fileID: 7421601927158152430}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Boiler_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17264,7 +17264,7 @@ GameObject:
   - component: {fileID: 4132595663445708362}
   - component: {fileID: 7155751924007150412}
   - component: {fileID: 4396235570208766721}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bridge_centre_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17347,7 +17347,7 @@ GameObject:
   - component: {fileID: 952149400106816987}
   - component: {fileID: 1928272889685308886}
   - component: {fileID: 3714883015672080588}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bonfire_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17430,7 +17430,7 @@ GameObject:
   - component: {fileID: 3293349485869074518}
   - component: {fileID: 3439971501143467961}
   - component: {fileID: 5529161544783496536}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_6_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17513,7 +17513,7 @@ GameObject:
   - component: {fileID: 4382342044418362042}
   - component: {fileID: 1195434214985133060}
   - component: {fileID: 994108113309222422}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Rack_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17596,7 +17596,7 @@ GameObject:
   - component: {fileID: 5906459330246228744}
   - component: {fileID: 5472362842294500226}
   - component: {fileID: 1130604272259729949}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17681,7 +17681,7 @@ GameObject:
   - component: {fileID: 7424169676733732578}
   - component: {fileID: 5735823819454450826}
   - component: {fileID: 2055355559970509897}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -17939,7 +17939,7 @@ GameObject:
   - component: {fileID: 7415317108117795903}
   - component: {fileID: 1618083944711773504}
   - component: {fileID: 8106273659274648525}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18067,7 +18067,7 @@ GameObject:
   - component: {fileID: 3916265654951535337}
   - component: {fileID: 8686479339487909746}
   - component: {fileID: 5629878073051221696}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Meat_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18150,7 +18150,7 @@ GameObject:
   - component: {fileID: 1158923591042512721}
   - component: {fileID: 7791955007837807078}
   - component: {fileID: 8162354302878544568}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18233,7 +18233,7 @@ GameObject:
   - component: {fileID: 8818943861119638194}
   - component: {fileID: 1162679771800371005}
   - component: {fileID: 4775200074367130010}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18316,7 +18316,7 @@ GameObject:
   - component: {fileID: 7281493978322613396}
   - component: {fileID: 5197040433747084133}
   - component: {fileID: 4996566586901591804}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Hoe_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18388,6 +18388,43 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &1525530409845136970
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6915063656445569056}
+  m_Layer: 0
+  m_Name: Monster
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6915063656445569056
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525530409845136970}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2778524323157875283}
+  - {fileID: 843095045605277422}
+  - {fileID: 255520344114050557}
+  - {fileID: 6933368211260189653}
+  - {fileID: 5713298240732937455}
+  - {fileID: 9056847991216705049}
+  m_Father: {fileID: 7998638903484316818}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1531821779210116968
 GameObject:
   m_ObjectHideFlags: 0
@@ -18401,7 +18438,7 @@ GameObject:
   - component: {fileID: 8234973118730945921}
   - component: {fileID: 4094455096648164850}
   - component: {fileID: 2809652782724171842}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18531,7 +18568,7 @@ GameObject:
   - component: {fileID: 7194175954739469484}
   - component: {fileID: 1651681248147331005}
   - component: {fileID: 5204557398002969271}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18661,7 +18698,7 @@ GameObject:
   - component: {fileID: 8002455697854053150}
   - component: {fileID: 5533537361103437357}
   - component: {fileID: 7711950098378929012}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -18789,7 +18826,7 @@ GameObject:
   - component: {fileID: 2706630563797777407}
   - component: {fileID: 9177523656378722449}
   - component: {fileID: 5401669854544028415}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18874,7 +18911,7 @@ GameObject:
   - component: {fileID: 2435499720482342064}
   - component: {fileID: 8915489860875481451}
   - component: {fileID: 580030749773080337}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1 (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19004,7 +19041,7 @@ GameObject:
   - component: {fileID: 2359850138665501826}
   - component: {fileID: 9177326971166343309}
   - component: {fileID: 7630046715443372773}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19132,7 +19169,7 @@ GameObject:
   - component: {fileID: 6353953890144450916}
   - component: {fileID: 5695554665157443724}
   - component: {fileID: 1236147898157070575}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19215,7 +19252,7 @@ GameObject:
   - component: {fileID: 2025527784293662353}
   - component: {fileID: 6082556147180232055}
   - component: {fileID: 3719260849427606941}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_5_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19300,7 +19337,7 @@ GameObject:
   - component: {fileID: 6923652355510009443}
   - component: {fileID: 6031817108767276643}
   - component: {fileID: 1756590041598416735}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Poleaxe
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -19428,7 +19465,7 @@ GameObject:
   - component: {fileID: 236716161627020103}
   - component: {fileID: 255276350282863129}
   - component: {fileID: 3911262444881606804}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Meat_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19511,7 +19548,7 @@ GameObject:
   - component: {fileID: 2808479310245555682}
   - component: {fileID: 3038818142552460854}
   - component: {fileID: 8683200192396839198}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19596,7 +19633,7 @@ GameObject:
   - component: {fileID: 8008679755504067184}
   - component: {fileID: 2881620036470496994}
   - component: {fileID: 1173544737920764387}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19726,7 +19763,7 @@ GameObject:
   - component: {fileID: 536796057184180820}
   - component: {fileID: 2425179894663108576}
   - component: {fileID: 5086212957366775936}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (4)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -24718,7 +24755,7 @@ GameObject:
   - component: {fileID: 6987984488083502459}
   - component: {fileID: 9081380598650598322}
   - component: {fileID: 4471863617078765843}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket (2)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -24846,7 +24883,7 @@ GameObject:
   - component: {fileID: 3479841676218181457}
   - component: {fileID: 6960509535020834020}
   - component: {fileID: 6126009608567287702}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24931,7 +24968,7 @@ GameObject:
   - component: {fileID: 5687286611513387949}
   - component: {fileID: 8780964462002818060}
   - component: {fileID: 3720051337890912609}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Rack_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25061,7 +25098,7 @@ GameObject:
   - component: {fileID: 3403086166334414788}
   - component: {fileID: 8641833584970719454}
   - component: {fileID: 1043219449096464955}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Cheese_2
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -25189,7 +25226,7 @@ GameObject:
   - component: {fileID: 8889850100977402203}
   - component: {fileID: 1547352772322632795}
   - component: {fileID: 8350182011427268914}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25274,7 +25311,7 @@ GameObject:
   - component: {fileID: 8076404716318003834}
   - component: {fileID: 8203300202312157874}
   - component: {fileID: 7620834593404032175}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25404,7 +25441,7 @@ GameObject:
   - component: {fileID: 9083225978475930312}
   - component: {fileID: 1474684695643454818}
   - component: {fileID: 5856797542594838679}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25534,7 +25571,7 @@ GameObject:
   - component: {fileID: 153686882883645368}
   - component: {fileID: 8508537503564722906}
   - component: {fileID: 1201179922932271108}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_3 (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25664,7 +25701,7 @@ GameObject:
   - component: {fileID: 6070115595494138027}
   - component: {fileID: 9026768165550733339}
   - component: {fileID: 2808311462513292777}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25792,7 +25829,7 @@ GameObject:
   - component: {fileID: 9029993906516959117}
   - component: {fileID: 507270557538325611}
   - component: {fileID: 1288177409763012033}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25877,7 +25914,7 @@ GameObject:
   - component: {fileID: 4706407649769831762}
   - component: {fileID: 1251287426002896830}
   - component: {fileID: 1108936791150971953}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_3 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26005,7 +26042,7 @@ GameObject:
   - component: {fileID: 7285120637964529805}
   - component: {fileID: 1663668320997673550}
   - component: {fileID: 3099758571537365578}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_3_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26088,7 +26125,7 @@ GameObject:
   - component: {fileID: 8802504150949879584}
   - component: {fileID: 4474590626234269008}
   - component: {fileID: 3125408609429604614}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Claws_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26171,7 +26208,7 @@ GameObject:
   - component: {fileID: 3791097581804246365}
   - component: {fileID: 72363861369821048}
   - component: {fileID: 4229443952936667371}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Carrot_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26256,7 +26293,7 @@ GameObject:
   - component: {fileID: 3346619365173158817}
   - component: {fileID: 1739067915348355971}
   - component: {fileID: 3776770697130323511}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26386,7 +26423,7 @@ GameObject:
   - component: {fileID: 5969159900907204072}
   - component: {fileID: 8180055380270565624}
   - component: {fileID: 4001291501967651166}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (2)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -26514,7 +26551,7 @@ GameObject:
   - component: {fileID: 6690006537499845974}
   - component: {fileID: 6636734842876141267}
   - component: {fileID: 6614960730870514438}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_4_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26599,7 +26636,7 @@ GameObject:
   - component: {fileID: 619464212103209074}
   - component: {fileID: 3784023356640926014}
   - component: {fileID: 8408276034337989973}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26727,7 +26764,7 @@ GameObject:
   - component: {fileID: 4251153957235126112}
   - component: {fileID: 3162108238439793765}
   - component: {fileID: 3901955621619395517}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26810,7 +26847,7 @@ GameObject:
   - component: {fileID: 5554466983557092622}
   - component: {fileID: 4074976931494782403}
   - component: {fileID: 3722548357803160412}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26893,7 +26930,7 @@ GameObject:
   - component: {fileID: 4936295596462014083}
   - component: {fileID: 3246474136143751564}
   - component: {fileID: 8389841791676664256}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26976,7 +27013,7 @@ GameObject:
   - component: {fileID: 4790241494852632741}
   - component: {fileID: 3963232654565265834}
   - component: {fileID: 8730130644977095224}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27061,7 +27098,7 @@ GameObject:
   - component: {fileID: 7596997154300170903}
   - component: {fileID: 1376281859229352296}
   - component: {fileID: 2621219469967420553}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket (3)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -27189,7 +27226,7 @@ GameObject:
   - component: {fileID: 8152466364402592582}
   - component: {fileID: 9187185926925539785}
   - component: {fileID: 5878247085210740923}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27272,7 +27309,7 @@ GameObject:
   - component: {fileID: 5290078272557370291}
   - component: {fileID: 1425646793641212954}
   - component: {fileID: 1030127620708821813}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27355,7 +27392,7 @@ GameObject:
   - component: {fileID: 5983653131128451447}
   - component: {fileID: 5123653599197970575}
   - component: {fileID: 6806869133914034905}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Tomato_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27438,7 +27475,7 @@ GameObject:
   - component: {fileID: 2126880786092786401}
   - component: {fileID: 5987616680563257649}
   - component: {fileID: 865667188672483795}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27523,7 +27560,7 @@ GameObject:
   - component: {fileID: 5516520843534946982}
   - component: {fileID: 7758263787845144823}
   - component: {fileID: 7245280571273868063}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27651,7 +27688,7 @@ GameObject:
   - component: {fileID: 14095118796788305}
   - component: {fileID: 5718987651228373535}
   - component: {fileID: 8244345243257027031}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27734,7 +27771,7 @@ GameObject:
   - component: {fileID: 9116206871197750980}
   - component: {fileID: 2905886001442294531}
   - component: {fileID: 9076627232533446828}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27819,7 +27856,7 @@ GameObject:
   - component: {fileID: 2784305207009033002}
   - component: {fileID: 8800367792456736233}
   - component: {fileID: 4179734112010029062}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Sword_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -27947,7 +27984,7 @@ GameObject:
   - component: {fileID: 9099094789307312829}
   - component: {fileID: 7644425481434040902}
   - component: {fileID: 8758907704963115368}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28030,7 +28067,7 @@ GameObject:
   - component: {fileID: 5855251424588254248}
   - component: {fileID: 6488369295568563474}
   - component: {fileID: 1740717303204451723}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28115,7 +28152,7 @@ GameObject:
   - component: {fileID: 3433799862197930066}
   - component: {fileID: 8240087878477870041}
   - component: {fileID: 1722693148965811133}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -28245,7 +28282,7 @@ GameObject:
   - component: {fileID: 300927755160209782}
   - component: {fileID: 5562041185957451010}
   - component: {fileID: 3978471629762829239}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_3 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28373,7 +28410,7 @@ GameObject:
   - component: {fileID: 1253133730390186372}
   - component: {fileID: 6904711114935005239}
   - component: {fileID: 1369883635817270709}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28456,7 +28493,7 @@ GameObject:
   - component: {fileID: 5536541255518729709}
   - component: {fileID: 8300803578670550196}
   - component: {fileID: 8156039146866508786}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33384,7 +33421,7 @@ GameObject:
   - component: {fileID: 4129191143826888766}
   - component: {fileID: 2976313366611898524}
   - component: {fileID: 727225933530821942}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33512,7 +33549,7 @@ GameObject:
   - component: {fileID: 4018149191836226187}
   - component: {fileID: 3404189590016841082}
   - component: {fileID: 8127963614931630272}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33597,7 +33634,7 @@ GameObject:
   - component: {fileID: 1376506640890089532}
   - component: {fileID: 5588279477469778376}
   - component: {fileID: 7584369758591196344}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1 (3)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -33727,7 +33764,7 @@ GameObject:
   - component: {fileID: 4480392117669874695}
   - component: {fileID: 6920315216578329554}
   - component: {fileID: 8897240009065856954}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33862,7 +33899,7 @@ GameObject:
   - component: {fileID: 4059621116401371077}
   - component: {fileID: 6163735534064656692}
   - component: {fileID: 4063652031278251096}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Carrot_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33992,7 +34029,7 @@ GameObject:
   - component: {fileID: 6803323767977723750}
   - component: {fileID: 8858396509335112980}
   - component: {fileID: 1048118986125623274}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34125,7 +34162,7 @@ GameObject:
   - component: {fileID: 8969554520067291787}
   - component: {fileID: 3357160843129344496}
   - component: {fileID: 6545390452572312643}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34208,7 +34245,7 @@ GameObject:
   - component: {fileID: 8375690374308476673}
   - component: {fileID: 1323331600100287863}
   - component: {fileID: 3449159445711790712}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39133,7 +39170,7 @@ GameObject:
   - component: {fileID: 5022902193324406010}
   - component: {fileID: 5975334832829062581}
   - component: {fileID: 5650334579174632975}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: "\u0421allboard_LOD0"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39216,7 +39253,7 @@ GameObject:
   - component: {fileID: 3840794789156334837}
   - component: {fileID: 8311462854755336627}
   - component: {fileID: 8209591180654541666}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39301,7 +39338,7 @@ GameObject:
   - component: {fileID: 5758861486585174434}
   - component: {fileID: 7832624051321935172}
   - component: {fileID: 5616343911371524178}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Case_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -39429,7 +39466,7 @@ GameObject:
   - component: {fileID: 1517214754647558919}
   - component: {fileID: 3396731567430423325}
   - component: {fileID: 5672016108346675643}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1_LD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39514,7 +39551,7 @@ GameObject:
   - component: {fileID: 2867506866101680784}
   - component: {fileID: 5567445781441386571}
   - component: {fileID: 3551720120548748642}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -39644,7 +39681,7 @@ GameObject:
   - component: {fileID: 96275318720901318}
   - component: {fileID: 84782316039652545}
   - component: {fileID: 571801935007648751}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Carrot_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -39774,7 +39811,7 @@ GameObject:
   - component: {fileID: 4708931877181981606}
   - component: {fileID: 4415170723136577876}
   - component: {fileID: 5005137388405003732}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1 (2)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -39902,7 +39939,7 @@ GameObject:
   - component: {fileID: 8818117462496489690}
   - component: {fileID: 4013463436770897874}
   - component: {fileID: 4097185383696635079}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bridge_left_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39987,7 +40024,7 @@ GameObject:
   - component: {fileID: 4250380590854326106}
   - component: {fileID: 3407551938536915500}
   - component: {fileID: 8907923986805946645}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40115,7 +40152,7 @@ GameObject:
   - component: {fileID: 4649516850325846735}
   - component: {fileID: 2393335875240189521}
   - component: {fileID: 4332885857811926770}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40200,7 +40237,7 @@ GameObject:
   - component: {fileID: 1147700081154468030}
   - component: {fileID: 6493401992480587921}
   - component: {fileID: 940877204525531154}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Boiler
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40328,7 +40365,7 @@ GameObject:
   - component: {fileID: 4779429223749408134}
   - component: {fileID: 3951354951557085127}
   - component: {fileID: 8072768756495175563}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40400,6 +40437,56 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &2786451973727650450
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 255520344114050557}
+  - component: {fileID: 5954223032393896729}
+  m_Layer: 0
+  m_Name: Golem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &255520344114050557
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2786451973727650450}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 158.6, y: 54.314, z: 123}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6915063656445569056}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5954223032393896729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2786451973727650450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78980be8731fca84f8f4daee1af0e1c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  monsterPrefab:
+  - {fileID: 9196725715499327274, guid: 8bd7cb9ca941c5341aad787b4d3c76d1, type: 3}
+  - {fileID: 4419362639326528142, guid: 4bc1bc0dd644fa34d835022220d1d91f, type: 3}
+  - {fileID: 8887072041992533788, guid: e85b38687eb106144b135a920a2cc205, type: 3}
+  patrolRange: 15
+  interval: 10
 --- !u!1 &2806049691236038586
 GameObject:
   m_ObjectHideFlags: 0
@@ -40413,7 +40500,7 @@ GameObject:
   - component: {fileID: 3341608445787853673}
   - component: {fileID: 3340831979156642993}
   - component: {fileID: 6616724976162995783}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40541,7 +40628,7 @@ GameObject:
   - component: {fileID: 2597974211060914831}
   - component: {fileID: 3260705543189399393}
   - component: {fileID: 2948374631299199403}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Case_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40624,7 +40711,7 @@ GameObject:
   - component: {fileID: 4100675146497765494}
   - component: {fileID: 3045673288575860653}
   - component: {fileID: 6904985372531270160}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40841,7 +40928,7 @@ GameObject:
   - component: {fileID: 7196295803746794623}
   - component: {fileID: 9208149795666673748}
   - component: {fileID: 6414771571999179353}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -40971,7 +41058,7 @@ GameObject:
   - component: {fileID: 4837805599612713978}
   - component: {fileID: 7319927052654783293}
   - component: {fileID: 8217969757559779876}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41099,7 +41186,7 @@ GameObject:
   - component: {fileID: 4029952372627515264}
   - component: {fileID: 185603554602877434}
   - component: {fileID: 5239279482707644127}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Plate_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41182,7 +41269,7 @@ GameObject:
   - component: {fileID: 574040669492286630}
   - component: {fileID: 3092337037495256767}
   - component: {fileID: 7587556080011002278}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41265,7 +41352,7 @@ GameObject:
   - component: {fileID: 8953820926386205619}
   - component: {fileID: 3840824617735399411}
   - component: {fileID: 466344114611821079}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Case_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41348,7 +41435,7 @@ GameObject:
   - component: {fileID: 1101196979952612364}
   - component: {fileID: 3158279740726210568}
   - component: {fileID: 1237488812718065977}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41433,7 +41520,7 @@ GameObject:
   - component: {fileID: 5331713372020195377}
   - component: {fileID: 7330755395570122625}
   - component: {fileID: 77444217885756480}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41563,7 +41650,7 @@ GameObject:
   - component: {fileID: 3025972280221427855}
   - component: {fileID: 3037874828250644343}
   - component: {fileID: 4868459267495765893}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41698,7 +41785,7 @@ GameObject:
   - component: {fileID: 1221231857697438578}
   - component: {fileID: 1279700725286487101}
   - component: {fileID: 579504189269924901}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1 (2)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -41826,7 +41913,7 @@ GameObject:
   - component: {fileID: 3259904029334263891}
   - component: {fileID: 8843209953778179771}
   - component: {fileID: 4634962572415204990}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41909,7 +41996,7 @@ GameObject:
   - component: {fileID: 7424991864590545415}
   - component: {fileID: 9071440398654806755}
   - component: {fileID: 5998711903329886555}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42112,7 +42199,7 @@ GameObject:
   - component: {fileID: 737590721869275468}
   - component: {fileID: 6201249146392502518}
   - component: {fileID: 6856851668762614507}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lantern_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42240,7 +42327,7 @@ GameObject:
   - component: {fileID: 2793400876985139975}
   - component: {fileID: 7521573473078384700}
   - component: {fileID: 121353017237447716}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42325,7 +42412,7 @@ GameObject:
   - component: {fileID: 1692456677693096472}
   - component: {fileID: 7978679030721439133}
   - component: {fileID: 5335715817981324383}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42453,7 +42540,7 @@ GameObject:
   - component: {fileID: 2596590331842489665}
   - component: {fileID: 5243536211086567141}
   - component: {fileID: 8058109153374018122}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42538,7 +42625,7 @@ GameObject:
   - component: {fileID: 7878806213624267964}
   - component: {fileID: 9211472495944161463}
   - component: {fileID: 8011622791041579974}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bridge_centre
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42672,7 +42759,7 @@ GameObject:
   - component: {fileID: 4827902870223226806}
   - component: {fileID: 4749395628661463912}
   - component: {fileID: 8262440594469076773}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Table_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47728,7 +47815,7 @@ GameObject:
   - component: {fileID: 6103138459379632158}
   - component: {fileID: 3616622965011321013}
   - component: {fileID: 960981059162990434}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47813,7 +47900,7 @@ GameObject:
   - component: {fileID: 7144142694031184200}
   - component: {fileID: 3992308055798911871}
   - component: {fileID: 843977118583502}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (8)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -47943,7 +48030,7 @@ GameObject:
   - component: {fileID: 5872861837194294602}
   - component: {fileID: 2706575235961267236}
   - component: {fileID: 2037659925356731776}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48073,7 +48160,7 @@ GameObject:
   - component: {fileID: 8087102802022579480}
   - component: {fileID: 6863152360426832978}
   - component: {fileID: 4322185955231785123}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -48368,7 +48455,7 @@ GameObject:
   - component: {fileID: 380320813640047097}
   - component: {fileID: 8447202409235413761}
   - component: {fileID: 4065010453940452253}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Rack_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48451,7 +48538,7 @@ GameObject:
   - component: {fileID: 8819668080313438322}
   - component: {fileID: 7879795448734850123}
   - component: {fileID: 7254786506735865220}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48536,7 +48623,7 @@ GameObject:
   - component: {fileID: 8690360196042692281}
   - component: {fileID: 6025083933090478646}
   - component: {fileID: 2238621256637122345}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48664,7 +48751,7 @@ GameObject:
   - component: {fileID: 6969569462909635696}
   - component: {fileID: 3795084214040281608}
   - component: {fileID: 7033220435547084023}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48747,7 +48834,7 @@ GameObject:
   - component: {fileID: 1262161634542857918}
   - component: {fileID: 6076353687829479545}
   - component: {fileID: 381074440124428134}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_4_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48832,7 +48919,7 @@ GameObject:
   - component: {fileID: 1727525348841757552}
   - component: {fileID: 7357410904351392569}
   - component: {fileID: 2373357173547773232}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_6
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -48960,7 +49047,7 @@ GameObject:
   - component: {fileID: 6580491828926267185}
   - component: {fileID: 1644898324525012881}
   - component: {fileID: 7727183285125916960}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Meat_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49043,7 +49130,7 @@ GameObject:
   - component: {fileID: 1725125298544717879}
   - component: {fileID: 2912889335042083531}
   - component: {fileID: 6185562507849979729}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49126,7 +49213,7 @@ GameObject:
   - component: {fileID: 7798637591882485638}
   - component: {fileID: 5456068276491616956}
   - component: {fileID: 2060383345315437143}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49211,7 +49298,7 @@ GameObject:
   - component: {fileID: 5501847374151740201}
   - component: {fileID: 7829842662331422643}
   - component: {fileID: 6366691714799191008}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Axe
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -49339,7 +49426,7 @@ GameObject:
   - component: {fileID: 5832033607438192078}
   - component: {fileID: 1722846016954164687}
   - component: {fileID: 2855719603838035166}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bridge_left_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49424,7 +49511,7 @@ GameObject:
   - component: {fileID: 6334648161778357713}
   - component: {fileID: 6686168347614371880}
   - component: {fileID: 7670510772017278890}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49554,7 +49641,7 @@ GameObject:
   - component: {fileID: 7477281224732168303}
   - component: {fileID: 3336798684145912716}
   - component: {fileID: 2096771111945161043}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_3 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49682,7 +49769,7 @@ GameObject:
   - component: {fileID: 7748106327142879321}
   - component: {fileID: 978546636506969228}
   - component: {fileID: 7210454295585842489}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chest_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49765,7 +49852,7 @@ GameObject:
   - component: {fileID: 9144310985005338360}
   - component: {fileID: 3682566531451113806}
   - component: {fileID: 1635054091070453992}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49850,7 +49937,7 @@ GameObject:
   - component: {fileID: 247188851068098810}
   - component: {fileID: 3718225305300911957}
   - component: {fileID: 7444173813187841727}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49972,6 +50059,39 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.7033093, y: 3.4423196, z: 0.71519303}
   m_Center: {x: -0.48260453, y: 1.7218889, z: 0.000000059604645}
+--- !u!1 &3643464771499144763
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4476429667055792149}
+  m_Layer: 0
+  m_Name: NPC
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4476429667055792149
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3643464771499144763}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 239511306917888337}
+  - {fileID: 1174069215461093289}
+  m_Father: {fileID: 7998638903484316818}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3674908941905130703
 GameObject:
   m_ObjectHideFlags: 0
@@ -49983,7 +50103,7 @@ GameObject:
   - component: {fileID: 3082695400849981484}
   - component: {fileID: 1398178020840423983}
   - component: {fileID: 2150630366086780123}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Smelter_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50068,7 +50188,7 @@ GameObject:
   - component: {fileID: 7947760322452561398}
   - component: {fileID: 6151544266761979668}
   - component: {fileID: 1647687274762582232}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50198,7 +50318,7 @@ GameObject:
   - component: {fileID: 4914262742912749390}
   - component: {fileID: 6857566825648522118}
   - component: {fileID: 4149658851104956158}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50328,7 +50448,7 @@ GameObject:
   - component: {fileID: 8180404515397062755}
   - component: {fileID: 9122079401335019493}
   - component: {fileID: 4408435216197683958}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50463,7 +50583,7 @@ GameObject:
   - component: {fileID: 5111723279998254669}
   - component: {fileID: 3200546650031206306}
   - component: {fileID: 6301012309725260922}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50591,7 +50711,7 @@ GameObject:
   - component: {fileID: 3040675232289559337}
   - component: {fileID: 6033324747070068963}
   - component: {fileID: 293546701326926683}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50700,6 +50820,8 @@ Transform:
   - {fileID: 9165618255259537579}
   - {fileID: 7936993390015322971}
   - {fileID: 3488141955053549524}
+  - {fileID: 4476429667055792149}
+  - {fileID: 6915063656445569056}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!218 &2265819160072597701
@@ -50785,7 +50907,7 @@ GameObject:
   - component: {fileID: 7486238227732654953}
   - component: {fileID: 7336322522126817592}
   - component: {fileID: 2666464565706274703}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50868,7 +50990,7 @@ GameObject:
   - component: {fileID: 4606877936531481298}
   - component: {fileID: 27248221553935612}
   - component: {fileID: 4505041447177889763}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50953,7 +51075,7 @@ GameObject:
   - component: {fileID: 3151830747582220310}
   - component: {fileID: 6594086918586532384}
   - component: {fileID: 6302262200598780564}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Fish (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -51081,7 +51203,7 @@ GameObject:
   - component: {fileID: 4117990437943420370}
   - component: {fileID: 3272297542539144359}
   - component: {fileID: 545343457217113065}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51166,7 +51288,7 @@ GameObject:
   - component: {fileID: 4679132130843062649}
   - component: {fileID: 5328101302014940646}
   - component: {fileID: 2691203893633819077}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51301,7 +51423,7 @@ GameObject:
   - component: {fileID: 4232679955374636599}
   - component: {fileID: 3992416107290649833}
   - component: {fileID: 3389159154457477467}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Case_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -51431,7 +51553,7 @@ GameObject:
   - component: {fileID: 2105648320941067355}
   - component: {fileID: 8207041020896161025}
   - component: {fileID: 4066519178989607719}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bridge_right
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51567,7 +51689,7 @@ GameObject:
   - component: {fileID: 1084252287855937015}
   - component: {fileID: 4346155772061674077}
   - component: {fileID: 4292221632347820845}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (3)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -51823,7 +51945,7 @@ GameObject:
   - component: {fileID: 8321796429863226648}
   - component: {fileID: 6880790332945119356}
   - component: {fileID: 388582211842714767}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51908,7 +52030,7 @@ GameObject:
   - component: {fileID: 5517595398698714422}
   - component: {fileID: 212699122094973664}
   - component: {fileID: 6859528792388923954}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52036,7 +52158,7 @@ GameObject:
   - component: {fileID: 4773926704761390089}
   - component: {fileID: 5922395802004427259}
   - component: {fileID: 5518129429395205485}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52119,7 +52241,7 @@ GameObject:
   - component: {fileID: 1461809408584438512}
   - component: {fileID: 2331580390398143689}
   - component: {fileID: 6484006804913315912}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_7_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52202,7 +52324,7 @@ GameObject:
   - component: {fileID: 8534083639373623634}
   - component: {fileID: 187982148943027512}
   - component: {fileID: 3748028904551257949}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Boat_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52287,7 +52409,7 @@ GameObject:
   - component: {fileID: 6705637562918065223}
   - component: {fileID: 4384938844539729136}
   - component: {fileID: 3071201419082788115}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Meat_2
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -52417,7 +52539,7 @@ GameObject:
   - component: {fileID: 548176304300147544}
   - component: {fileID: 9020518880484857223}
   - component: {fileID: 5934231234046231757}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bottle_2
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -52545,7 +52667,7 @@ GameObject:
   - component: {fileID: 5862882988128364526}
   - component: {fileID: 7765943328277677115}
   - component: {fileID: 793507080625856997}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52628,7 +52750,7 @@ GameObject:
   - component: {fileID: 7283168797938057006}
   - component: {fileID: 4065094700674920557}
   - component: {fileID: 5906566535290086630}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52713,7 +52835,7 @@ GameObject:
   - component: {fileID: 8856818447122984877}
   - component: {fileID: 8525015037011152421}
   - component: {fileID: 1070992834101932351}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52843,7 +52965,7 @@ GameObject:
   - component: {fileID: 669891310592372895}
   - component: {fileID: 9186992730701233770}
   - component: {fileID: 7918437158041279439}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (5)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -52971,7 +53093,7 @@ GameObject:
   - component: {fileID: 5852517283984386967}
   - component: {fileID: 331564713138016039}
   - component: {fileID: 109511241920182736}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53056,7 +53178,7 @@ GameObject:
   - component: {fileID: 3131080164003057518}
   - component: {fileID: 598825165081740228}
   - component: {fileID: 3072468288186000484}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -53184,7 +53306,7 @@ GameObject:
   - component: {fileID: 7359181003753732776}
   - component: {fileID: 1122534791424824407}
   - component: {fileID: 7830189865943913845}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53267,7 +53389,7 @@ GameObject:
   - component: {fileID: 7316290460008505369}
   - component: {fileID: 5412080972112572019}
   - component: {fileID: 2213718477552483551}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53352,7 +53474,7 @@ GameObject:
   - component: {fileID: 5540294231536719572}
   - component: {fileID: 5830239774032121069}
   - component: {fileID: 7682971569661594782}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: "\u0421allboard"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53485,7 +53607,7 @@ GameObject:
   - component: {fileID: 7394133910199015826}
   - component: {fileID: 8636128408718016649}
   - component: {fileID: 1959811616578008373}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53568,7 +53690,7 @@ GameObject:
   - component: {fileID: 3122974832430132051}
   - component: {fileID: 6928256566456149160}
   - component: {fileID: 6336119089283166752}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53651,7 +53773,7 @@ GameObject:
   - component: {fileID: 5444109850618971982}
   - component: {fileID: 5658392491104724686}
   - component: {fileID: 7047084491596176962}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -58709,7 +58831,7 @@ GameObject:
   - component: {fileID: 1123559402589727155}
   - component: {fileID: 6164084127094889481}
   - component: {fileID: 7764932840810880317}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1 (4)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -58839,7 +58961,7 @@ GameObject:
   - component: {fileID: 6352311893577181362}
   - component: {fileID: 8329892961885549504}
   - component: {fileID: 425232162536914896}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -58967,7 +59089,7 @@ GameObject:
   - component: {fileID: 8803537895836110387}
   - component: {fileID: 2086302764015549231}
   - component: {fileID: 9125031990744647694}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59052,7 +59174,7 @@ GameObject:
   - component: {fileID: 573253269595480700}
   - component: {fileID: 4399631279196979770}
   - component: {fileID: 3511136932762195481}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59180,7 +59302,7 @@ GameObject:
   - component: {fileID: 7188396019254351657}
   - component: {fileID: 5927306282765098818}
   - component: {fileID: 149836696080816474}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_6_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59263,7 +59385,7 @@ GameObject:
   - component: {fileID: 6319185147277760088}
   - component: {fileID: 4495619440685628512}
   - component: {fileID: 4185132601422109281}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59348,7 +59470,7 @@ GameObject:
   - component: {fileID: 6830675533033087517}
   - component: {fileID: 4055790478815796652}
   - component: {fileID: 3462554465432848806}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_4
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -59478,7 +59600,7 @@ GameObject:
   - component: {fileID: 8122975550811618093}
   - component: {fileID: 8614095330364260657}
   - component: {fileID: 7453942463338602685}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59606,7 +59728,7 @@ GameObject:
   - component: {fileID: 5613835067017762327}
   - component: {fileID: 8757564953717849900}
   - component: {fileID: 895728474557182713}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59689,7 +59811,7 @@ GameObject:
   - component: {fileID: 567866400071399178}
   - component: {fileID: 3837288245641729769}
   - component: {fileID: 1339575654955896650}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59774,7 +59896,7 @@ GameObject:
   - component: {fileID: 7322027113588328823}
   - component: {fileID: 1069347372377743390}
   - component: {fileID: 937948534634483295}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59907,7 +60029,7 @@ GameObject:
   - component: {fileID: 5030549328233096508}
   - component: {fileID: 1560823436192762196}
   - component: {fileID: 181683167349711497}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59992,7 +60114,7 @@ GameObject:
   - component: {fileID: 791573854003866894}
   - component: {fileID: 8981159917106544617}
   - component: {fileID: 2984301503278550297}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60120,7 +60242,7 @@ GameObject:
   - component: {fileID: 6784081239358359650}
   - component: {fileID: 5767311801495583181}
   - component: {fileID: 1509975743950898132}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Rake_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60203,7 +60325,7 @@ GameObject:
   - component: {fileID: 4048696641605489381}
   - component: {fileID: 4130582136153272319}
   - component: {fileID: 3095477836637574768}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60288,7 +60410,7 @@ GameObject:
   - component: {fileID: 2870482135559248368}
   - component: {fileID: 5038478075660229930}
   - component: {fileID: 8291652150423161016}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60416,7 +60538,7 @@ GameObject:
   - component: {fileID: 289934502822966605}
   - component: {fileID: 5199983504227618649}
   - component: {fileID: 8303937859639369291}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60501,7 +60623,7 @@ GameObject:
   - component: {fileID: 1683753940748140625}
   - component: {fileID: 6087372358574820437}
   - component: {fileID: 1219802314432673401}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60629,7 +60751,7 @@ GameObject:
   - component: {fileID: 2050361490877588706}
   - component: {fileID: 4892496280065667199}
   - component: {fileID: 5239460159635497345}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_5_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60712,7 +60834,7 @@ GameObject:
   - component: {fileID: 2493842143478424014}
   - component: {fileID: 7079960588362321069}
   - component: {fileID: 2935674509958789345}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60927,7 +61049,7 @@ GameObject:
   - component: {fileID: 5722049368482392186}
   - component: {fileID: 3448596917490168898}
   - component: {fileID: 688863423679843089}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Tomato_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61010,7 +61132,7 @@ GameObject:
   - component: {fileID: 8262758102773329150}
   - component: {fileID: 3303308713737810462}
   - component: {fileID: 3062133417316074675}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Anvil_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61095,7 +61217,7 @@ GameObject:
   - component: {fileID: 224081567491090362}
   - component: {fileID: 5199720532604480693}
   - component: {fileID: 1011579337444476224}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_5 (2)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -61223,7 +61345,7 @@ GameObject:
   - component: {fileID: 2853293657130179792}
   - component: {fileID: 3802658645909101208}
   - component: {fileID: 9221513167263010413}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61306,7 +61428,7 @@ GameObject:
   - component: {fileID: 4532755665445116864}
   - component: {fileID: 7196000166910242944}
   - component: {fileID: 1916813001660537612}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61389,7 +61511,7 @@ GameObject:
   - component: {fileID: 2276093685776220927}
   - component: {fileID: 4153435914643594220}
   - component: {fileID: 5543051101163788419}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_4_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61472,7 +61594,7 @@ GameObject:
   - component: {fileID: 1400119867217542296}
   - component: {fileID: 3463334830250936666}
   - component: {fileID: 6131665018994076126}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61555,7 +61677,7 @@ GameObject:
   - component: {fileID: 5386639676249473957}
   - component: {fileID: 1264708310481949897}
   - component: {fileID: 3873459546060983001}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61638,7 +61760,7 @@ GameObject:
   - component: {fileID: 5077716716979843536}
   - component: {fileID: 5193422382201024885}
   - component: {fileID: 8667337214097183854}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61723,7 +61845,7 @@ GameObject:
   - component: {fileID: 7236815040278205116}
   - component: {fileID: 845115158328621453}
   - component: {fileID: 5811425283823060315}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61851,7 +61973,7 @@ GameObject:
   - component: {fileID: 6866849569317656075}
   - component: {fileID: 5794455810082645605}
   - component: {fileID: 7133122258471828476}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61934,7 +62056,7 @@ GameObject:
   - component: {fileID: 3134217790380568021}
   - component: {fileID: 3374948172665584940}
   - component: {fileID: 820895953746527609}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -62019,7 +62141,7 @@ GameObject:
   - component: {fileID: 1794787163789751740}
   - component: {fileID: 4174999716711475247}
   - component: {fileID: 1272459543132605226}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_3
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -62147,7 +62269,7 @@ GameObject:
   - component: {fileID: 1377224173832914523}
   - component: {fileID: 7474719296565473275}
   - component: {fileID: 572713404014229493}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -62232,7 +62354,7 @@ GameObject:
   - component: {fileID: 1440328548703829113}
   - component: {fileID: 222032444701944452}
   - component: {fileID: 8686640634702083454}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Hoe (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -62360,7 +62482,7 @@ GameObject:
   - component: {fileID: 3542300600910584358}
   - component: {fileID: 7984709465956409771}
   - component: {fileID: 3343140887589399468}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Axe_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -62445,7 +62567,7 @@ GameObject:
   - component: {fileID: 1659749382529615561}
   - component: {fileID: 5909542387492653562}
   - component: {fileID: 1489643615463007979}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -62578,7 +62700,7 @@ GameObject:
   - component: {fileID: 5288002190588152655}
   - component: {fileID: 7901919422732992152}
   - component: {fileID: 1508726835910657586}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Carrot_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -62663,7 +62785,7 @@ GameObject:
   - component: {fileID: 3803695484868707821}
   - component: {fileID: 7583395373606538567}
   - component: {fileID: 1448345531409941973}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lantern_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -62793,7 +62915,7 @@ GameObject:
   - component: {fileID: 2678838062783924702}
   - component: {fileID: 7011440510285713676}
   - component: {fileID: 4545292509558192049}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -62923,7 +63045,7 @@ GameObject:
   - component: {fileID: 4790991635898159356}
   - component: {fileID: 629839521914562824}
   - component: {fileID: 7188700172423683084}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63056,7 +63178,7 @@ GameObject:
   - component: {fileID: 2753954092027955345}
   - component: {fileID: 3925094114953069490}
   - component: {fileID: 5263038731344708519}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63222,7 +63344,7 @@ GameObject:
   - component: {fileID: 233076373731359714}
   - component: {fileID: 3084451094428169486}
   - component: {fileID: 4703496508594850502}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63305,7 +63427,7 @@ GameObject:
   - component: {fileID: 9154763113829716536}
   - component: {fileID: 514391213863445228}
   - component: {fileID: 8393732780283277656}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63388,7 +63510,7 @@ GameObject:
   - component: {fileID: 6882931293033343987}
   - component: {fileID: 8251797692769775029}
   - component: {fileID: 7795812381712193480}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_3_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63471,7 +63593,7 @@ GameObject:
   - component: {fileID: 3069747350085614707}
   - component: {fileID: 3499642563132850919}
   - component: {fileID: 7878074933022969236}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63554,7 +63676,7 @@ GameObject:
   - component: {fileID: 8880819549282769373}
   - component: {fileID: 2935604642341055806}
   - component: {fileID: 6960126858844454334}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Rake_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63637,7 +63759,7 @@ GameObject:
   - component: {fileID: 4800244226616746342}
   - component: {fileID: 3291684057764913571}
   - component: {fileID: 8246414775093821170}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63722,7 +63844,7 @@ GameObject:
   - component: {fileID: 2531540551037256962}
   - component: {fileID: 4476459275454520848}
   - component: {fileID: 5278755695158644457}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bonfire
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63853,7 +63975,7 @@ GameObject:
   - component: {fileID: 7534164416520271356}
   - component: {fileID: 4464513433271823284}
   - component: {fileID: 6370187485854766817}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Meat_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -63983,7 +64105,7 @@ GameObject:
   - component: {fileID: 4091906834914465772}
   - component: {fileID: 794305710516172979}
   - component: {fileID: 2641000569818555849}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64116,7 +64238,7 @@ GameObject:
   - component: {fileID: 640474008533372165}
   - component: {fileID: 1656047938561075851}
   - component: {fileID: 7448401217959774266}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64201,7 +64323,7 @@ GameObject:
   - component: {fileID: 5714745386316527288}
   - component: {fileID: 3232602025744740786}
   - component: {fileID: 7861959391075300932}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Rack_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64329,7 +64451,7 @@ GameObject:
   - component: {fileID: 7354926422949394521}
   - component: {fileID: 1085031213002419440}
   - component: {fileID: 6689224030387995811}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64401,6 +64523,57 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &5136388529487997397
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2778524323157875283}
+  - component: {fileID: 7398525286130304506}
+  m_Layer: 0
+  m_Name: Pig
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2778524323157875283
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5136388529487997397}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 127.37, y: 54.314, z: 63.36}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6915063656445569056}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7398525286130304506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5136388529487997397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78980be8731fca84f8f4daee1af0e1c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  monsterPrefab:
+  - {fileID: 7176169329811941646, guid: ff75d0820021144458ef0e5f7149a658, type: 3}
+  - {fileID: 507132411138114636, guid: fac79285d0ddd204b84ce55efff833f2, type: 3}
+  - {fileID: 5737856326827304512, guid: 7afc210b0be24f140b6352edcde11335, type: 3}
+  - {fileID: 6389370246585302006, guid: c6143810bfce79741bf12eb9dad6a6bf, type: 3}
+  patrolRange: 10
+  interval: 10
 --- !u!1 &5157684457012071569
 GameObject:
   m_ObjectHideFlags: 0
@@ -64414,7 +64587,7 @@ GameObject:
   - component: {fileID: 5710995524551706512}
   - component: {fileID: 7974171709461766975}
   - component: {fileID: 8877690847134318779}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5 (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64544,7 +64717,7 @@ GameObject:
   - component: {fileID: 90204660754763797}
   - component: {fileID: 8523037791150407552}
   - component: {fileID: 5636346803225128356}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Rake
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -64661,6 +64834,54 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.28345823, y: 0.056123376, z: 1.450175}
   m_Center: {x: 0.001336813, y: 0.02416116, z: -0.04856503}
+--- !u!1 &5218623877568507937
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9056847991216705049}
+  - component: {fileID: 8061085021929425276}
+  m_Layer: 0
+  m_Name: Boss
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9056847991216705049
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5218623877568507937}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 140.5, y: 54.314, z: 101.4}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6915063656445569056}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8061085021929425276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5218623877568507937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78980be8731fca84f8f4daee1af0e1c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  monsterPrefab:
+  - {fileID: 1579785090531278418, guid: 65304632db314eb408eff6b4a3667ef1, type: 3}
+  patrolRange: 20
+  interval: 20
 --- !u!1 &5246810909346979243
 GameObject:
   m_ObjectHideFlags: 0
@@ -69534,7 +69755,7 @@ GameObject:
   - component: {fileID: 7497648291287499692}
   - component: {fileID: 3286864964990912382}
   - component: {fileID: 7605993809986455916}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Maul_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -69617,7 +69838,7 @@ GameObject:
   - component: {fileID: 2294577944986915045}
   - component: {fileID: 3261995919129958814}
   - component: {fileID: 5955994665927581726}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_4_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -69700,7 +69921,7 @@ GameObject:
   - component: {fileID: 2640156321252758129}
   - component: {fileID: 5849020959262578042}
   - component: {fileID: 680784067911068805}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -69785,7 +70006,7 @@ GameObject:
   - component: {fileID: 5907980341653587272}
   - component: {fileID: 5312864866072489951}
   - component: {fileID: 5964927438857128051}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -69920,7 +70141,7 @@ GameObject:
   - component: {fileID: 7427284641505248848}
   - component: {fileID: 7429714421306401512}
   - component: {fileID: 2295905353175807084}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70048,7 +70269,7 @@ GameObject:
   - component: {fileID: 4484904941557860572}
   - component: {fileID: 8589766785609422611}
   - component: {fileID: 6194566565256270514}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70133,7 +70354,7 @@ GameObject:
   - component: {fileID: 7730710643442632872}
   - component: {fileID: 5170897511785155947}
   - component: {fileID: 5516737126791974273}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70266,7 +70487,7 @@ GameObject:
   - component: {fileID: 141696733168190099}
   - component: {fileID: 7719654840485422873}
   - component: {fileID: 8164069602742667500}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70349,7 +70570,7 @@ GameObject:
   - component: {fileID: 7419991941831320259}
   - component: {fileID: 5635358439988539479}
   - component: {fileID: 7172485431912834103}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70432,7 +70653,7 @@ GameObject:
   - component: {fileID: 4348408527253488823}
   - component: {fileID: 1030051340147014325}
   - component: {fileID: 9004173447922106334}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lantern_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70515,7 +70736,7 @@ GameObject:
   - component: {fileID: 2281697006295274001}
   - component: {fileID: 1477321556003236699}
   - component: {fileID: 740600357702935194}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Table_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70598,7 +70819,7 @@ GameObject:
   - component: {fileID: 3312022588641665989}
   - component: {fileID: 107551655380046220}
   - component: {fileID: 4456072811297401512}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70681,7 +70902,7 @@ GameObject:
   - component: {fileID: 4267644516996970820}
   - component: {fileID: 8342733216193435393}
   - component: {fileID: 8719003870858689774}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70764,7 +70985,7 @@ GameObject:
   - component: {fileID: 285160425012197580}
   - component: {fileID: 4591582101023847390}
   - component: {fileID: 6012333088324752428}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Smelter_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70847,7 +71068,7 @@ GameObject:
   - component: {fileID: 444633039183276557}
   - component: {fileID: 2940709151514010799}
   - component: {fileID: 5796170360380920250}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70930,7 +71151,7 @@ GameObject:
   - component: {fileID: 3836598410464357880}
   - component: {fileID: 9076736744856729648}
   - component: {fileID: 6033986211724804191}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_6_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -71015,7 +71236,7 @@ GameObject:
   - component: {fileID: 7818771162727671253}
   - component: {fileID: 1142168703090462680}
   - component: {fileID: 3454994049311842094}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -71143,7 +71364,7 @@ GameObject:
   - component: {fileID: 134144443515716442}
   - component: {fileID: 4680377970401414266}
   - component: {fileID: 140625898248854517}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1_LD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -71228,7 +71449,7 @@ GameObject:
   - component: {fileID: 2003001056463204465}
   - component: {fileID: 919388311962640933}
   - component: {fileID: 769068833303812635}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -71356,7 +71577,7 @@ GameObject:
   - component: {fileID: 6221616142760760611}
   - component: {fileID: 581526867365226979}
   - component: {fileID: 4497993604437832185}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -71439,7 +71660,7 @@ GameObject:
   - component: {fileID: 6694336063021313859}
   - component: {fileID: 598476355603156121}
   - component: {fileID: 8235024394769810675}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -71522,7 +71743,7 @@ GameObject:
   - component: {fileID: 1639600102892508133}
   - component: {fileID: 1076415047805030485}
   - component: {fileID: 8443967244101345027}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -71607,7 +71828,7 @@ GameObject:
   - component: {fileID: 6268356007534583036}
   - component: {fileID: 6476606511349449764}
   - component: {fileID: 96263192834932023}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1 (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -71737,7 +71958,7 @@ GameObject:
   - component: {fileID: 3082774366147539425}
   - component: {fileID: 46300517839066931}
   - component: {fileID: 3828637718864792196}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (4)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -71854,6 +72075,57 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.7866075, y: 0.51293635, z: 0.78660756}
   m_Center: {x: -0.000000014901161, y: 0.2548194, z: 0}
+--- !u!1 &5705281017664798006
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 843095045605277422}
+  - component: {fileID: 534982713735063527}
+  m_Layer: 0
+  m_Name: Tampora
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &843095045605277422
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5705281017664798006}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 131.39, y: 54.314, z: 83.07}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6915063656445569056}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &534982713735063527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5705281017664798006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78980be8731fca84f8f4daee1af0e1c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  monsterPrefab:
+  - {fileID: 6979397065184066507, guid: 74a19567c1c74dd4bb14a247c8ede8a3, type: 3}
+  - {fileID: 702086493507485415, guid: 4ee90f09260134a4dac4e9f769c3672e, type: 3}
+  - {fileID: 5633577328031484009, guid: c628464154cf37445b4cb8fdf36099c0, type: 3}
+  - {fileID: 6979397065184066507, guid: 74a19567c1c74dd4bb14a247c8ede8a3, type: 3}
+  patrolRange: 15
+  interval: 10
 --- !u!1 &5711021651965774794
 GameObject:
   m_ObjectHideFlags: 0
@@ -71867,7 +72139,7 @@ GameObject:
   - component: {fileID: 8930576599937043109}
   - component: {fileID: 5945228425807094702}
   - component: {fileID: 712638764339937877}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Axe
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -71997,7 +72269,7 @@ GameObject:
   - component: {fileID: 8734752721590825749}
   - component: {fileID: 1823119283744112041}
   - component: {fileID: 8331752974229832917}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bridge_left
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72131,7 +72403,7 @@ GameObject:
   - component: {fileID: 134858326170243245}
   - component: {fileID: 5012412939014248394}
   - component: {fileID: 2361390853367222325}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72216,7 +72488,7 @@ GameObject:
   - component: {fileID: 4392580297447278628}
   - component: {fileID: 8175926166329283691}
   - component: {fileID: 6170214935551888370}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Plate_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -72346,7 +72618,7 @@ GameObject:
   - component: {fileID: 4893377750589216806}
   - component: {fileID: 3932769036745541517}
   - component: {fileID: 3394480639802759493}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72481,7 +72753,7 @@ GameObject:
   - component: {fileID: 1108330208984743023}
   - component: {fileID: 5151428872083343456}
   - component: {fileID: 394565075547041756}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72611,7 +72883,7 @@ GameObject:
   - component: {fileID: 6716690451012464699}
   - component: {fileID: 183105555975682762}
   - component: {fileID: 1900285236226460354}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72741,7 +73013,7 @@ GameObject:
   - component: {fileID: 6909146877064271739}
   - component: {fileID: 1373888510152551439}
   - component: {fileID: 7948256899138495156}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Cheese_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -72869,7 +73141,7 @@ GameObject:
   - component: {fileID: 6177729478280322293}
   - component: {fileID: 2104402540471738179}
   - component: {fileID: 661221255079438558}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72954,7 +73226,7 @@ GameObject:
   - component: {fileID: 8859796879534093446}
   - component: {fileID: 5926349808341359542}
   - component: {fileID: 4385014802220182243}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73082,7 +73354,7 @@ GameObject:
   - component: {fileID: 3786876277286157177}
   - component: {fileID: 1654808392070452480}
   - component: {fileID: 6132426704214924593}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73293,7 +73565,7 @@ GameObject:
   - component: {fileID: 2689229919089467317}
   - component: {fileID: 7952351050847159415}
   - component: {fileID: 1087113006410352229}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Fish_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73376,7 +73648,7 @@ GameObject:
   - component: {fileID: 5661763078533702754}
   - component: {fileID: 6557415439447898226}
   - component: {fileID: 2468234683488846080}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73459,7 +73731,7 @@ GameObject:
   - component: {fileID: 6540441527048194466}
   - component: {fileID: 3846806724700963717}
   - component: {fileID: 4745060367768788995}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_5_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73542,7 +73814,7 @@ GameObject:
   - component: {fileID: 3166166490875451280}
   - component: {fileID: 5409266602951276540}
   - component: {fileID: 8416685109782779741}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1_LD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73625,7 +73897,7 @@ GameObject:
   - component: {fileID: 3887956756936488349}
   - component: {fileID: 4392411652796515434}
   - component: {fileID: 4881556901073631316}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73710,7 +73982,7 @@ GameObject:
   - component: {fileID: 5983090803145678129}
   - component: {fileID: 6232725548542254877}
   - component: {fileID: 4462324724258816040}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bonfire
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73839,7 +74111,7 @@ GameObject:
   - component: {fileID: 7219186809541065087}
   - component: {fileID: 6749063485859732345}
   - component: {fileID: 6930361382458695950}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73922,7 +74194,7 @@ GameObject:
   - component: {fileID: 6930598583957651808}
   - component: {fileID: 1441351816914562863}
   - component: {fileID: 5784550504082134368}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74007,7 +74279,7 @@ GameObject:
   - component: {fileID: 247826456559670305}
   - component: {fileID: 5776774653882503529}
   - component: {fileID: 7526612326379665659}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74135,7 +74407,7 @@ GameObject:
   - component: {fileID: 5665068588861271343}
   - component: {fileID: 5638420048872718559}
   - component: {fileID: 1671680816839717572}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74220,7 +74492,7 @@ GameObject:
   - component: {fileID: 3937473279856306217}
   - component: {fileID: 3784388159332550637}
   - component: {fileID: 7654153279204496020}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Washtub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74337,6 +74609,57 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.637151, y: 0.57267034, z: 1.219312}
   m_Center: {x: 0, y: 0.29077882, z: 0.0020825565}
+--- !u!1 &6067809962565271852
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6933368211260189653}
+  - component: {fileID: 3199444540569358234}
+  m_Layer: 0
+  m_Name: Gazer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6933368211260189653
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6067809962565271852}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 144.9, y: 54.314, z: 93}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6915063656445569056}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3199444540569358234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6067809962565271852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78980be8731fca84f8f4daee1af0e1c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  monsterPrefab:
+  - {fileID: 6783770199393391439, guid: 262e9009ddeba2b49b8f37bbbddc95f6, type: 3}
+  - {fileID: 3143298820165627004, guid: a83f5df95895636489bc23a01641885f, type: 3}
+  - {fileID: 1485747909465968990, guid: 401a61a0df108f04682478a8a3bc4265, type: 3}
+  - {fileID: 4279928654187369561, guid: b75207d06b06df244b3ceceefd8452c7, type: 3}
+  patrolRange: 15
+  interval: 10
 --- !u!1 &6120224099096409031
 GameObject:
   m_ObjectHideFlags: 0
@@ -74350,7 +74673,7 @@ GameObject:
   - component: {fileID: 3723155870479538002}
   - component: {fileID: 4630011098446278216}
   - component: {fileID: 4915523308324897012}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Rack_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74480,7 +74803,7 @@ GameObject:
   - component: {fileID: 1426381263134151078}
   - component: {fileID: 5720501146398401754}
   - component: {fileID: 4575480194568411094}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Apple_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74610,7 +74933,7 @@ GameObject:
   - component: {fileID: 2871251398667050846}
   - component: {fileID: 5436121550754137520}
   - component: {fileID: 5075016977230785777}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74743,7 +75066,7 @@ GameObject:
   - component: {fileID: 1369211366943854998}
   - component: {fileID: 1126705524458133526}
   - component: {fileID: 7426426056739871600}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Maul_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74828,7 +75151,7 @@ GameObject:
   - component: {fileID: 6058705896614853550}
   - component: {fileID: 4571500695370925885}
   - component: {fileID: 3181880571088750117}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1 (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -74956,7 +75279,7 @@ GameObject:
   - component: {fileID: 3477887547128172181}
   - component: {fileID: 8076162564268601152}
   - component: {fileID: 4064494736990420242}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_4_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75041,7 +75364,7 @@ GameObject:
   - component: {fileID: 1922290519112197949}
   - component: {fileID: 946168515478408657}
   - component: {fileID: 480388748857840034}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_3 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75169,7 +75492,7 @@ GameObject:
   - component: {fileID: 2836966023453646611}
   - component: {fileID: 6830816215512425544}
   - component: {fileID: 8321235733247154356}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lantern_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75252,7 +75575,7 @@ GameObject:
   - component: {fileID: 6041403601969322787}
   - component: {fileID: 4874880822177810487}
   - component: {fileID: 8682624824202662377}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75335,7 +75658,7 @@ GameObject:
   - component: {fileID: 4127797076012054834}
   - component: {fileID: 8820715435317995864}
   - component: {fileID: 3770944342220471287}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Cheese_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75418,7 +75741,7 @@ GameObject:
   - component: {fileID: 8277897055058485286}
   - component: {fileID: 2924319703573251097}
   - component: {fileID: 2360209290800034742}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75503,7 +75826,7 @@ GameObject:
   - component: {fileID: 7240807123830219372}
   - component: {fileID: 854318196890124815}
   - component: {fileID: 3073862716221115681}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75633,7 +75956,7 @@ GameObject:
   - component: {fileID: 1750021938229963890}
   - component: {fileID: 6041985747128185898}
   - component: {fileID: 2380871306968383609}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75761,7 +76084,7 @@ GameObject:
   - component: {fileID: 1110812481587832542}
   - component: {fileID: 3271004331843286012}
   - component: {fileID: 2796410234473734235}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75974,7 +76297,7 @@ GameObject:
   - component: {fileID: 6137989859962132215}
   - component: {fileID: 3124070643063174960}
   - component: {fileID: 334438847524425105}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Rack_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76102,7 +76425,7 @@ GameObject:
   - component: {fileID: 5831362760173527988}
   - component: {fileID: 1760657906795998807}
   - component: {fileID: 618735357091363362}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bottle_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76185,7 +76508,7 @@ GameObject:
   - component: {fileID: 7414658311297853775}
   - component: {fileID: 7282888668142907827}
   - component: {fileID: 1446266933152492480}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76270,7 +76593,7 @@ GameObject:
   - component: {fileID: 4911762182572476906}
   - component: {fileID: 5223178072270978011}
   - component: {fileID: 7512521614259499809}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Carrot_1 (2)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -76398,7 +76721,7 @@ GameObject:
   - component: {fileID: 8516158118704123027}
   - component: {fileID: 2918670320114180191}
   - component: {fileID: 3712854829919189180}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76481,7 +76804,7 @@ GameObject:
   - component: {fileID: 9025055163282643011}
   - component: {fileID: 2442490868312771045}
   - component: {fileID: 8839695381838541131}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76566,7 +76889,7 @@ GameObject:
   - component: {fileID: 6400286428550686162}
   - component: {fileID: 8226145999425455824}
   - component: {fileID: 2147152841112777916}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_4 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76696,7 +77019,7 @@ GameObject:
   - component: {fileID: 29371206358842093}
   - component: {fileID: 4254360306944876046}
   - component: {fileID: 6599420787179024496}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_6 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76824,7 +77147,7 @@ GameObject:
   - component: {fileID: 925645082917438027}
   - component: {fileID: 5869299794027472236}
   - component: {fileID: 2251131471143176787}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76909,7 +77232,7 @@ GameObject:
   - component: {fileID: 4271716244682721301}
   - component: {fileID: 7481717141558108626}
   - component: {fileID: 5642441297944561483}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1 (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77165,7 +77488,7 @@ GameObject:
   - component: {fileID: 3648059208672816584}
   - component: {fileID: 711296772335060999}
   - component: {fileID: 7092004710577691229}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: "\u0421allboard_LOD1"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77248,7 +77571,7 @@ GameObject:
   - component: {fileID: 8510925947695854713}
   - component: {fileID: 3278795207394089733}
   - component: {fileID: 1938752250586155263}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77331,7 +77654,7 @@ GameObject:
   - component: {fileID: 7730720327436317170}
   - component: {fileID: 3945828906611542004}
   - component: {fileID: 3508274258960246559}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Cheese_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77414,7 +77737,7 @@ GameObject:
   - component: {fileID: 3839029113254045924}
   - component: {fileID: 6036828037846327064}
   - component: {fileID: 3419263346367123495}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_3_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77497,7 +77820,7 @@ GameObject:
   - component: {fileID: 2561775307751907024}
   - component: {fileID: 861622498998497813}
   - component: {fileID: 5622319879388243178}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77580,7 +77903,7 @@ GameObject:
   - component: {fileID: 3005482317422048083}
   - component: {fileID: 1617934097882525513}
   - component: {fileID: 7135542191732399305}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77663,7 +77986,7 @@ GameObject:
   - component: {fileID: 5530213867342890570}
   - component: {fileID: 506835714341434198}
   - component: {fileID: 3343089901862392541}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77746,7 +78069,7 @@ GameObject:
   - component: {fileID: 3036061776191972113}
   - component: {fileID: 1162637060342679978}
   - component: {fileID: 2334186443920463298}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77831,7 +78154,7 @@ GameObject:
   - component: {fileID: 997429979398930860}
   - component: {fileID: 4043360484853740737}
   - component: {fileID: 559108866147831992}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77966,7 +78289,7 @@ GameObject:
   - component: {fileID: 1548288554448201588}
   - component: {fileID: 8629294150279994343}
   - component: {fileID: 4163208016029394025}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -78094,7 +78417,7 @@ GameObject:
   - component: {fileID: 2548359264528175354}
   - component: {fileID: 832419489053292384}
   - component: {fileID: 2488715521678358015}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -83021,7 +83344,7 @@ GameObject:
   - component: {fileID: 1169392049564780944}
   - component: {fileID: 8260914433824429493}
   - component: {fileID: 603714973298654724}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -83154,7 +83477,7 @@ GameObject:
   - component: {fileID: 5818692449387925048}
   - component: {fileID: 8564275306785591048}
   - component: {fileID: 5342577621517456248}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Rack_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -83239,7 +83562,7 @@ GameObject:
   - component: {fileID: 5505900623787667572}
   - component: {fileID: 587004225887670470}
   - component: {fileID: 3911384461205595484}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -83369,7 +83692,7 @@ GameObject:
   - component: {fileID: 7807817114009459257}
   - component: {fileID: 8298804935786552208}
   - component: {fileID: 8805535036092508187}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -83504,7 +83827,7 @@ GameObject:
   - component: {fileID: 443985676812249543}
   - component: {fileID: 3469860643410051587}
   - component: {fileID: 3612391462605554231}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Maul
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -83634,7 +83957,7 @@ GameObject:
   - component: {fileID: 5690822575762585596}
   - component: {fileID: 7688926534829001921}
   - component: {fileID: 2058379981361816598}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Tomato_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -83764,7 +84087,7 @@ GameObject:
   - component: {fileID: 2649271761391275940}
   - component: {fileID: 9151975013751850811}
   - component: {fileID: 2556637717362652625}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -83892,7 +84215,7 @@ GameObject:
   - component: {fileID: 5782223010176534608}
   - component: {fileID: 4101613556994643581}
   - component: {fileID: 6495338016535935903}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Meat_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -83977,7 +84300,7 @@ GameObject:
   - component: {fileID: 4151402249281784646}
   - component: {fileID: 6668075619902739049}
   - component: {fileID: 6885117836708434557}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Tomato_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -84107,7 +84430,7 @@ GameObject:
   - component: {fileID: 8474897463595823713}
   - component: {fileID: 7259544439486961128}
   - component: {fileID: 7553819414563751485}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -84242,7 +84565,7 @@ GameObject:
   - component: {fileID: 3301683460999744452}
   - component: {fileID: 384341350553062365}
   - component: {fileID: 3042779964336631017}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_3 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -84377,7 +84700,7 @@ GameObject:
   - component: {fileID: 4678878343265444684}
   - component: {fileID: 3204635911218757718}
   - component: {fileID: 6288429318245643266}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -84510,7 +84833,7 @@ GameObject:
   - component: {fileID: 6146214200156989828}
   - component: {fileID: 6189028450836858517}
   - component: {fileID: 4918990675188567920}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -84595,7 +84918,7 @@ GameObject:
   - component: {fileID: 4368502692485234047}
   - component: {fileID: 2783898494510542339}
   - component: {fileID: 7225805068676476447}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -84723,7 +85046,7 @@ GameObject:
   - component: {fileID: 8198967391893739978}
   - component: {fileID: 908589194367585805}
   - component: {fileID: 4926690491913934766}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -84806,7 +85129,7 @@ GameObject:
   - component: {fileID: 6924227804593439625}
   - component: {fileID: 1542378472747276564}
   - component: {fileID: 5756220936449164943}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -84891,7 +85214,7 @@ GameObject:
   - component: {fileID: 4096692252178769135}
   - component: {fileID: 8900270410451280864}
   - component: {fileID: 3535670996872831576}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -85021,7 +85344,7 @@ GameObject:
   - component: {fileID: 6765591290859670768}
   - component: {fileID: 6850883744051598124}
   - component: {fileID: 5008722078311552829}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1 (4)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -85151,7 +85474,7 @@ GameObject:
   - component: {fileID: 2564110742870917861}
   - component: {fileID: 5902140925132186957}
   - component: {fileID: 558400084148550995}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Meat_2
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -85281,7 +85604,7 @@ GameObject:
   - component: {fileID: 6597584117753201686}
   - component: {fileID: 7838712390224868463}
   - component: {fileID: 1909053356075050564}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1 (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -85409,7 +85732,7 @@ GameObject:
   - component: {fileID: 6672903001320750812}
   - component: {fileID: 133382278956871300}
   - component: {fileID: 6327603039117973448}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -85492,7 +85815,7 @@ GameObject:
   - component: {fileID: 2617653193938541805}
   - component: {fileID: 6928470368220969520}
   - component: {fileID: 7234322684792842930}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -85577,7 +85900,7 @@ GameObject:
   - component: {fileID: 8105888592227172385}
   - component: {fileID: 5948327044145954867}
   - component: {fileID: 5006936236422996988}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -85710,7 +86033,7 @@ GameObject:
   - component: {fileID: 5519312735659179040}
   - component: {fileID: 4102395420305976492}
   - component: {fileID: 3736641224907930882}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -85795,7 +86118,7 @@ GameObject:
   - component: {fileID: 6342711450123542176}
   - component: {fileID: 4300500564485781609}
   - component: {fileID: 20968456177352580}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_2
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -85925,7 +86248,7 @@ GameObject:
   - component: {fileID: 846417090946366234}
   - component: {fileID: 7923548155308339869}
   - component: {fileID: 8541111916477804649}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86136,7 +86459,7 @@ GameObject:
   - component: {fileID: 8907366158473201357}
   - component: {fileID: 6238019756645635979}
   - component: {fileID: 82630521436141826}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Shovel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86221,7 +86544,7 @@ GameObject:
   - component: {fileID: 8249710957332201795}
   - component: {fileID: 7852285372021113187}
   - component: {fileID: 5105825085757979740}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_3 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86349,7 +86672,7 @@ GameObject:
   - component: {fileID: 8948711751995907837}
   - component: {fileID: 7112973679366279967}
   - component: {fileID: 8265882426721438552}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86434,7 +86757,7 @@ GameObject:
   - component: {fileID: 8960010148088142635}
   - component: {fileID: 6973358804203329581}
   - component: {fileID: 8199091473380958800}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_6 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86605,7 +86928,7 @@ GameObject:
   - component: {fileID: 2542475732710191470}
   - component: {fileID: 6233510873345641245}
   - component: {fileID: 4279125092340445466}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -91550,7 +91873,7 @@ GameObject:
   - component: {fileID: 6927072996246224484}
   - component: {fileID: 6303035246765662670}
   - component: {fileID: 1564128757685333469}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -91635,7 +91958,7 @@ GameObject:
   - component: {fileID: 8262131960842936753}
   - component: {fileID: 7652756844393343161}
   - component: {fileID: 8896154466888411116}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_3 (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -91765,7 +92088,7 @@ GameObject:
   - component: {fileID: 7511710068079471000}
   - component: {fileID: 2748916915516186074}
   - component: {fileID: 6152755952114388781}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Case_2
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -92021,7 +92344,7 @@ GameObject:
   - component: {fileID: 7424116447658266317}
   - component: {fileID: 8693190922890096196}
   - component: {fileID: 2470779637199954527}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92104,7 +92427,7 @@ GameObject:
   - component: {fileID: 7517290813943433418}
   - component: {fileID: 8875275121494619521}
   - component: {fileID: 6548790910526703788}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92187,7 +92510,7 @@ GameObject:
   - component: {fileID: 6811850197904302694}
   - component: {fileID: 3910555630731286380}
   - component: {fileID: 1611020513316093856}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_6_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92270,7 +92593,7 @@ GameObject:
   - component: {fileID: 4266802690939234288}
   - component: {fileID: 8209728919373905102}
   - component: {fileID: 820696599511967502}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92353,7 +92676,7 @@ GameObject:
   - component: {fileID: 1191723981957955501}
   - component: {fileID: 6755871074888459736}
   - component: {fileID: 1266235444242419813}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1_LD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92438,7 +92761,7 @@ GameObject:
   - component: {fileID: 2629358389138061497}
   - component: {fileID: 5917681410577863396}
   - component: {fileID: 937523208394076365}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_3 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92573,7 +92896,7 @@ GameObject:
   - component: {fileID: 2320117489563860806}
   - component: {fileID: 8117433939667910742}
   - component: {fileID: 5199598473267125455}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -92701,7 +93024,7 @@ GameObject:
   - component: {fileID: 5462459152388753191}
   - component: {fileID: 6052747114149309669}
   - component: {fileID: 5314120311680415211}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92786,7 +93109,7 @@ GameObject:
   - component: {fileID: 4560210494654386113}
   - component: {fileID: 8040204343718148606}
   - component: {fileID: 259972318401204423}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92921,7 +93244,7 @@ GameObject:
   - component: {fileID: 1288701649444574275}
   - component: {fileID: 6051925444759219099}
   - component: {fileID: 2665978125620860074}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5 (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -93049,7 +93372,7 @@ GameObject:
   - component: {fileID: 3038380166958799362}
   - component: {fileID: 5992362851804006495}
   - component: {fileID: 3648118695990239036}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Fish_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -93132,7 +93455,7 @@ GameObject:
   - component: {fileID: 2873245318396917149}
   - component: {fileID: 241396610486271095}
   - component: {fileID: 7748970524532091283}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Case_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -93215,7 +93538,7 @@ GameObject:
   - component: {fileID: 8522220099167633017}
   - component: {fileID: 1039292509809364091}
   - component: {fileID: 6801037263039637912}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -93300,7 +93623,7 @@ GameObject:
   - component: {fileID: 7263751036406416217}
   - component: {fileID: 686256584483837893}
   - component: {fileID: 5948347611187031073}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -93428,7 +93751,7 @@ GameObject:
   - component: {fileID: 5906468399458596957}
   - component: {fileID: 1686938733605876950}
   - component: {fileID: 5195095585557444839}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -93513,7 +93836,7 @@ GameObject:
   - component: {fileID: 6694435800751078692}
   - component: {fileID: 8428760841296285830}
   - component: {fileID: 396296344672580923}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Smelter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -98620,7 +98943,7 @@ GameObject:
   - component: {fileID: 4073257204528079760}
   - component: {fileID: 5279953412895794300}
   - component: {fileID: 1597162348913958151}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bridge_right_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -98703,7 +99026,7 @@ GameObject:
   - component: {fileID: 3603724891036644354}
   - component: {fileID: 7013428236156811121}
   - component: {fileID: 6592908608840634619}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -103648,7 +103971,7 @@ GameObject:
   - component: {fileID: 6926420242143448036}
   - component: {fileID: 804829666321631466}
   - component: {fileID: 2412568610134774718}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_4_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -103733,7 +104056,7 @@ GameObject:
   - component: {fileID: 8315790752779057158}
   - component: {fileID: 4974194203785838719}
   - component: {fileID: 8008325133426279213}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Claws
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -103861,7 +104184,7 @@ GameObject:
   - component: {fileID: 4178293028283418782}
   - component: {fileID: 2422396708316235187}
   - component: {fileID: 1395734747710703702}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Sword_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -108979,7 +109302,7 @@ GameObject:
   - component: {fileID: 5266814705466788088}
   - component: {fileID: 5699577134904355110}
   - component: {fileID: 3273185911098756451}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Case_2 (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -109109,7 +109432,7 @@ GameObject:
   - component: {fileID: 6045503193026247677}
   - component: {fileID: 8254873292825326277}
   - component: {fileID: 8117482439980369151}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Fish
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -109237,7 +109560,7 @@ GameObject:
   - component: {fileID: 2126543737804374056}
   - component: {fileID: 8775705170229362465}
   - component: {fileID: 5192914084458782450}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pot_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -109322,7 +109645,7 @@ GameObject:
   - component: {fileID: 4032395830879394947}
   - component: {fileID: 5201292246917582578}
   - component: {fileID: 3926199154939795996}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -109450,7 +109773,7 @@ GameObject:
   - component: {fileID: 3335280024543238804}
   - component: {fileID: 3008397888794280033}
   - component: {fileID: 3814290136449496856}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -109535,7 +109858,7 @@ GameObject:
   - component: {fileID: 5248161483612770428}
   - component: {fileID: 5664469712137916316}
   - component: {fileID: 7637071587378186966}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -109668,7 +109991,7 @@ GameObject:
   - component: {fileID: 8087663344458606427}
   - component: {fileID: 8514036030015095842}
   - component: {fileID: 7817904803563923924}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Fish_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -109753,7 +110076,7 @@ GameObject:
   - component: {fileID: 8833983675034239289}
   - component: {fileID: 3273008908719088574}
   - component: {fileID: 6354535568047871899}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket (4)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -109881,7 +110204,7 @@ GameObject:
   - component: {fileID: 9069914936772185234}
   - component: {fileID: 7517061393374615833}
   - component: {fileID: 1246450080565902681}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -109964,7 +110287,7 @@ GameObject:
   - component: {fileID: 4537810679092171301}
   - component: {fileID: 7273605520015645346}
   - component: {fileID: 1911578885015658961}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Axe_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -110047,7 +110370,7 @@ GameObject:
   - component: {fileID: 5694463796462128176}
   - component: {fileID: 8765604308446354346}
   - component: {fileID: 6885581764718728431}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -110132,7 +110455,7 @@ GameObject:
   - component: {fileID: 4035162959520287887}
   - component: {fileID: 2718945940395240088}
   - component: {fileID: 1563605820621802552}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -110258,7 +110581,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9165618255259537579}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Environment
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -110517,7 +110840,7 @@ GameObject:
   - component: {fileID: 4470089772087642408}
   - component: {fileID: 7457387903338545205}
   - component: {fileID: 8875695293387159260}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -110600,7 +110923,7 @@ GameObject:
   - component: {fileID: 7850251634936929207}
   - component: {fileID: 6915218506963560791}
   - component: {fileID: 1929739596543900412}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -110683,7 +111006,7 @@ GameObject:
   - component: {fileID: 4826756242142833500}
   - component: {fileID: 500264567658086027}
   - component: {fileID: 7642300068217600317}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -110768,7 +111091,7 @@ GameObject:
   - component: {fileID: 6147673665704880336}
   - component: {fileID: 2222884048724039368}
   - component: {fileID: 573035938662426464}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_1 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -110896,7 +111219,7 @@ GameObject:
   - component: {fileID: 1102387113144597093}
   - component: {fileID: 3962349553671041342}
   - component: {fileID: 1937679594190710008}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Apple_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -110981,7 +111304,7 @@ GameObject:
   - component: {fileID: 820753413675461309}
   - component: {fileID: 7905090154939889897}
   - component: {fileID: 9142764309384251281}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -111109,7 +111432,7 @@ GameObject:
   - component: {fileID: 4402934904810466494}
   - component: {fileID: 3154913137529688451}
   - component: {fileID: 1455101268375638080}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -111194,7 +111517,7 @@ GameObject:
   - component: {fileID: 7582531387503002203}
   - component: {fileID: 1998711916297157723}
   - component: {fileID: 5673603468265782493}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Case_1 (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -111322,7 +111645,7 @@ GameObject:
   - component: {fileID: 1309265605465739659}
   - component: {fileID: 5157349421629070730}
   - component: {fileID: 3150146483736882493}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bonfire_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -111405,7 +111728,7 @@ GameObject:
   - component: {fileID: 6812770463353060103}
   - component: {fileID: 8818539288912166368}
   - component: {fileID: 4175266330905064481}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -111488,7 +111811,7 @@ GameObject:
   - component: {fileID: 6346140594472964029}
   - component: {fileID: 1224431604783340995}
   - component: {fileID: 7974907207709914901}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_6_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -111699,7 +112022,7 @@ GameObject:
   - component: {fileID: 7536060414201894544}
   - component: {fileID: 4705723524913436241}
   - component: {fileID: 7657360952057214329}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Fish_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -111782,7 +112105,7 @@ GameObject:
   - component: {fileID: 4745774056801968380}
   - component: {fileID: 2505107913039704147}
   - component: {fileID: 8267540841851981820}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -111865,7 +112188,7 @@ GameObject:
   - component: {fileID: 2273585383057172307}
   - component: {fileID: 9065621525049870490}
   - component: {fileID: 4101854933080609061}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Anvil_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -111948,7 +112271,7 @@ GameObject:
   - component: {fileID: 2912909619086088806}
   - component: {fileID: 8019775551138952527}
   - component: {fileID: 5332266626373408242}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Case_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112033,7 +112356,7 @@ GameObject:
   - component: {fileID: 3772104480206012148}
   - component: {fileID: 3778448919732120714}
   - component: {fileID: 260055630008637614}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Fish
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -112161,7 +112484,7 @@ GameObject:
   - component: {fileID: 2465881079665559150}
   - component: {fileID: 4885063802817061322}
   - component: {fileID: 7374546176832552447}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112244,7 +112567,7 @@ GameObject:
   - component: {fileID: 2782626646139368138}
   - component: {fileID: 6581355035875676980}
   - component: {fileID: 6290654218273744559}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112327,7 +112650,7 @@ GameObject:
   - component: {fileID: 6817342980965828240}
   - component: {fileID: 5350802344450598175}
   - component: {fileID: 5937625871009120159}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112412,7 +112735,7 @@ GameObject:
   - component: {fileID: 6610547629380210477}
   - component: {fileID: 890091220115416978}
   - component: {fileID: 14045947045538554}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112542,7 +112865,7 @@ GameObject:
   - component: {fileID: 5037194438623464571}
   - component: {fileID: 2326259204146529864}
   - component: {fileID: 3896133431538307163}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112670,7 +112993,7 @@ GameObject:
   - component: {fileID: 2975972201889705920}
   - component: {fileID: 133948284073686142}
   - component: {fileID: 9027491414731316058}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112755,7 +113078,7 @@ GameObject:
   - component: {fileID: 1041983830230529234}
   - component: {fileID: 3735934670842366072}
   - component: {fileID: 3387688505740602473}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_1 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112890,7 +113213,7 @@ GameObject:
   - component: {fileID: 7125049044542167234}
   - component: {fileID: 782387432897157579}
   - component: {fileID: 9118631287968108483}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113018,7 +113341,7 @@ GameObject:
   - component: {fileID: 1925287112439798838}
   - component: {fileID: 3338472144675701756}
   - component: {fileID: 7354195099607962785}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bridge_centre_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113101,7 +113424,7 @@ GameObject:
   - component: {fileID: 1185560031122715996}
   - component: {fileID: 6446001328167491265}
   - component: {fileID: 3766762250761005838}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113184,7 +113507,7 @@ GameObject:
   - component: {fileID: 7835294548871225843}
   - component: {fileID: 3193101700002019869}
   - component: {fileID: 1770958571692033576}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113267,7 +113590,7 @@ GameObject:
   - component: {fileID: 7591964928030231134}
   - component: {fileID: 7125224208577696305}
   - component: {fileID: 2306784102320622607}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1_LD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113352,7 +113675,7 @@ GameObject:
   - component: {fileID: 5332052463215853910}
   - component: {fileID: 5292405296058608859}
   - component: {fileID: 4449328330136385178}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Case_and_food_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113482,7 +113805,7 @@ GameObject:
   - component: {fileID: 3124312914430461273}
   - component: {fileID: 7135188203656067478}
   - component: {fileID: 8720281188505913917}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_2 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113747,7 +114070,7 @@ GameObject:
   - component: {fileID: 5999743106505871144}
   - component: {fileID: 7912542492663522701}
   - component: {fileID: 5231728005649308178}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Boiler_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113832,7 +114155,7 @@ GameObject:
   - component: {fileID: 3603529610969072812}
   - component: {fileID: 8171546182051572454}
   - component: {fileID: 1637245192128250636}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Meat_1
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -113960,7 +114283,7 @@ GameObject:
   - component: {fileID: 4875983947701158273}
   - component: {fileID: 3437404526031976512}
   - component: {fileID: 6847352454295297199}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Cart_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -114043,7 +114366,7 @@ GameObject:
   - component: {fileID: 7017897662138402811}
   - component: {fileID: 2797327158697264192}
   - component: {fileID: 1959244333264231637}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -114126,7 +114449,7 @@ GameObject:
   - component: {fileID: 6784711195125909271}
   - component: {fileID: 5802886031684685673}
   - component: {fileID: 5873920339937943157}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Rack_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119071,7 +119394,7 @@ GameObject:
   - component: {fileID: 8516394119222696095}
   - component: {fileID: 5461440230911790386}
   - component: {fileID: 5276229993135156449}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_3_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119154,7 +119477,7 @@ GameObject:
   - component: {fileID: 1395782828877509991}
   - component: {fileID: 2144154519669071128}
   - component: {fileID: 963760849132504547}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119239,7 +119562,7 @@ GameObject:
   - component: {fileID: 1940744203504055379}
   - component: {fileID: 5977648385309722857}
   - component: {fileID: 8887036727309899908}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chair_1 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119361,6 +119684,56 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.594826, y: 0.5413346, z: 0.5934851}
   m_Center: {x: 0.000020623207, y: 0.2682265, z: -0.0014987737}
+--- !u!1 &8617301519689756374
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5713298240732937455}
+  - component: {fileID: 533558301194806870}
+  m_Layer: 0
+  m_Name: Butterfly
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5713298240732937455
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8617301519689756374}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 159.6, y: 54.314, z: 98.5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6915063656445569056}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &533558301194806870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8617301519689756374}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78980be8731fca84f8f4daee1af0e1c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  monsterPrefab:
+  - {fileID: 7367837621429964355, guid: d5c830d9268fa3746907c7998753629c, type: 3}
+  - {fileID: 2765069493964222449, guid: 921d8a04346ba584aad4218433561220, type: 3}
+  - {fileID: 6267208095901630246, guid: 7188a2eb47d2e634a9c7a40cdf914cc9, type: 3}
+  patrolRange: 15
+  interval: 10
 --- !u!1 &8677275111522665756
 GameObject:
   m_ObjectHideFlags: 0
@@ -119374,7 +119747,7 @@ GameObject:
   - component: {fileID: 947874145045761745}
   - component: {fileID: 3368565089733619067}
   - component: {fileID: 4177125407027969221}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Boiler
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119504,7 +119877,7 @@ GameObject:
   - component: {fileID: 74246641972894118}
   - component: {fileID: 8601203163540790059}
   - component: {fileID: 8961913748618426710}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119639,7 +120012,7 @@ GameObject:
   - component: {fileID: 4963473089239462333}
   - component: {fileID: 3938133223133366735}
   - component: {fileID: 7624545558305693332}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119769,7 +120142,7 @@ GameObject:
   - component: {fileID: 5903870431661671384}
   - component: {fileID: 6753691100896601984}
   - component: {fileID: 2951719603000915218}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Pumpkin (7)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -119897,7 +120270,7 @@ GameObject:
   - component: {fileID: 4757694440225056089}
   - component: {fileID: 5907120584445616663}
   - component: {fileID: 2808302732573588511}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119980,7 +120353,7 @@ GameObject:
   - component: {fileID: 198632161505926555}
   - component: {fileID: 7120594519601180278}
   - component: {fileID: 4454834375493691879}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -120063,7 +120436,7 @@ GameObject:
   - component: {fileID: 363168125487532842}
   - component: {fileID: 3237171481360996803}
   - component: {fileID: 5406853471011518021}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Lamp_2_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -120274,7 +120647,7 @@ GameObject:
   - component: {fileID: 758335461047404761}
   - component: {fileID: 809882577837641942}
   - component: {fileID: 6505296231987788069}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Carrot_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -120357,7 +120730,7 @@ GameObject:
   - component: {fileID: 308661435158030994}
   - component: {fileID: 6455841025353574479}
   - component: {fileID: 157646844311717974}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -120442,7 +120815,7 @@ GameObject:
   - component: {fileID: 1590633819771225891}
   - component: {fileID: 8389407180503651238}
   - component: {fileID: 4043615907076243905}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Maul (1)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -120572,7 +120945,7 @@ GameObject:
   - component: {fileID: 3422435633837896767}
   - component: {fileID: 6437252646329493561}
   - component: {fileID: 6428846003650028661}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Barrel (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -120700,7 +121073,7 @@ GameObject:
   - component: {fileID: 5293823594674690036}
   - component: {fileID: 2082244592543585282}
   - component: {fileID: 5226516021807541107}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -120785,7 +121158,7 @@ GameObject:
   - component: {fileID: 3181154707535935593}
   - component: {fileID: 1702125113124407558}
   - component: {fileID: 3059008847256404865}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Bag_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -120915,7 +121288,7 @@ GameObject:
   - component: {fileID: 1458193929531947177}
   - component: {fileID: 8983797015993024829}
   - component: {fileID: 4641879874220280114}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121048,7 +121421,7 @@ GameObject:
   - component: {fileID: 4189312798667206367}
   - component: {fileID: 7748987528110919236}
   - component: {fileID: 8365343972066708686}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Log_2_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121131,7 +121504,7 @@ GameObject:
   - component: {fileID: 4848842226617968307}
   - component: {fileID: 7747343963045672078}
   - component: {fileID: 1235534486962185080}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Log_1_LD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121214,7 +121587,7 @@ GameObject:
   - component: {fileID: 2595263542605073665}
   - component: {fileID: 5962117312686269706}
   - component: {fileID: 8542570595130475047}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Poleaxe_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121299,7 +121672,7 @@ GameObject:
   - component: {fileID: 3209018632870641887}
   - component: {fileID: 7621250345902407837}
   - component: {fileID: 1332077748986055823}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Bucket
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -121427,7 +121800,7 @@ GameObject:
   - component: {fileID: 3310377045834665056}
   - component: {fileID: 3219003540636674932}
   - component: {fileID: 6996064530129810897}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_4_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121512,7 +121885,7 @@ GameObject:
   - component: {fileID: 5095854520779797979}
   - component: {fileID: 8693065948178664998}
   - component: {fileID: 927757249954101543}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Apple_1 (6)
   m_TagString: Item
   m_Icon: {fileID: 0}
@@ -121640,7 +122013,7 @@ GameObject:
   - component: {fileID: 8785347789647579093}
   - component: {fileID: 8262886210123896}
   - component: {fileID: 4217965629895641679}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121724,7 +122097,7 @@ GameObject:
   - component: {fileID: 2788263113022758108}
   - component: {fileID: 4456155447099171961}
   - component: {fileID: 5902213777412271093}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Carpet_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121828,7 +122201,7 @@ GameObject:
   - component: {fileID: 5512294206305794447}
   - component: {fileID: 1629428316817920777}
   - component: {fileID: 8825151669501043438}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_4 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121956,7 +122329,7 @@ GameObject:
   - component: {fileID: 8664869262964108143}
   - component: {fileID: 1852404315162011479}
   - component: {fileID: 575626741633920187}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_5_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -122041,7 +122414,7 @@ GameObject:
   - component: {fileID: 6862432353548743051}
   - component: {fileID: 2640228875676341669}
   - component: {fileID: 4171844381419460354}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Boat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -122169,7 +122542,7 @@ GameObject:
   - component: {fileID: 5076464633939428960}
   - component: {fileID: 147013528158587661}
   - component: {fileID: 4355192387491080590}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Box_1_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -122254,7 +122627,7 @@ GameObject:
   - component: {fileID: 4399964058176666551}
   - component: {fileID: 4292833359533213192}
   - component: {fileID: 8205496523492461714}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Chest_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -122389,7 +122762,7 @@ GameObject:
   - component: {fileID: 317080222780330666}
   - component: {fileID: 4609430906267277463}
   - component: {fileID: 9179232663847401725}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Shop_2 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -122524,7 +122897,7 @@ GameObject:
   - component: {fileID: 3598034606126023895}
   - component: {fileID: 2561106543071598406}
   - component: {fileID: 2653798688373032297}
-  m_Layer: 9
+  m_Layer: 0
   m_Name: Fence_4 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -122764,6 +123137,220 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 8592155001041845652, guid: dd8790b9dd227054880292c581a6570d, type: 3}
   m_PrefabInstance: {fileID: 407051401265686009}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1940115712603993359
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4476429667055792149}
+    m_Modifications:
+    - target: {fileID: 829038460565280804, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.x
+      value: -57.41218
+      objectReference: {fileID: 0}
+    - target: {fileID: 829038460565280804, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.y
+      value: -1.4670026
+      objectReference: {fileID: 0}
+    - target: {fileID: 829038460565280804, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: 0.9125344
+      objectReference: {fileID: 0}
+    - target: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 143.906
+      objectReference: {fileID: 0}
+    - target: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 53.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 165.113
+      objectReference: {fileID: 0}
+    - target: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.2888725
+      objectReference: {fileID: 0}
+    - target: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.95736766
+      objectReference: {fileID: 0}
+    - target: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 146.419
+      objectReference: {fileID: 0}
+    - target: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2559768137619841181, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.x
+      value: -46.528915
+      objectReference: {fileID: 0}
+    - target: {fileID: 2559768137619841181, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.y
+      value: 7.576748
+      objectReference: {fileID: 0}
+    - target: {fileID: 2559768137619841181, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: -38.5344
+      objectReference: {fileID: 0}
+    - target: {fileID: 2674158484482426287, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.x
+      value: 0.000094708026
+      objectReference: {fileID: 0}
+    - target: {fileID: 2674158484482426287, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: -90.00002
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747270162004571355, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.13091926
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747270162004571355, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.08727276
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747270162004571355, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.1369285
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747270162004571355, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.915298
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747270162004571355, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.08168977
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747270162004571355, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.39285898
+      objectReference: {fileID: 0}
+    - target: {fileID: 2747270162004571355, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.03490335
+      objectReference: {fileID: 0}
+    - target: {fileID: 4291168529330406912, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.x
+      value: 0.10578281
+      objectReference: {fileID: 0}
+    - target: {fileID: 4291168529330406912, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.y
+      value: -0.11496013
+      objectReference: {fileID: 0}
+    - target: {fileID: 4291168529330406912, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: -89.21778
+      objectReference: {fileID: 0}
+    - target: {fileID: 4631141762912207791, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.x
+      value: -46.528934
+      objectReference: {fileID: 0}
+    - target: {fileID: 4631141762912207791, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.y
+      value: -7.5778584
+      objectReference: {fileID: 0}
+    - target: {fileID: 4631141762912207791, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: 38.535957
+      objectReference: {fileID: 0}
+    - target: {fileID: 5407781861473653663, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.x
+      value: 88.90108
+      objectReference: {fileID: 0}
+    - target: {fileID: 5407781861473653663, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.y
+      value: -90.030556
+      objectReference: {fileID: 0}
+    - target: {fileID: 5407781861473653663, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: 179.97751
+      objectReference: {fileID: 0}
+    - target: {fileID: 5484262372700590377, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.x
+      value: 0.10591406
+      objectReference: {fileID: 0}
+    - target: {fileID: 5484262372700590377, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.y
+      value: 0.11492801
+      objectReference: {fileID: 0}
+    - target: {fileID: 5484262372700590377, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: 89.21887
+      objectReference: {fileID: 0}
+    - target: {fileID: 6123964015529471509, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.x
+      value: 88.89433
+      objectReference: {fileID: 0}
+    - target: {fileID: 6123964015529471509, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.y
+      value: 90.0148
+      objectReference: {fileID: 0}
+    - target: {fileID: 6123964015529471509, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: -179.99321
+      objectReference: {fileID: 0}
+    - target: {fileID: 6323465205805419578, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: configName
+      value: Merchant0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392113951017406621, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.x
+      value: 0.00006764781
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392113951017406621, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: 90.00002
+      objectReference: {fileID: 0}
+    - target: {fileID: 6393222192667121351, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.x
+      value: -57.412373
+      objectReference: {fileID: 0}
+    - target: {fileID: 6393222192667121351, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.y
+      value: 1.4652756
+      objectReference: {fileID: 0}
+    - target: {fileID: 6393222192667121351, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: -0.910505
+      objectReference: {fileID: 0}
+    - target: {fileID: 8563082327212334983, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_Name
+      value: Merchant0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9026466678261954689, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.y
+      value: -0.00015709427
+      objectReference: {fileID: 0}
+    - target: {fileID: 9026466678261954689, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+      propertyPath: m_RotationOffset.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+--- !u!4 &239511306917888337 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1854997843491550302, guid: 0a3a78804febaf34981c238e6c4e7c97, type: 3}
+  m_PrefabInstance: {fileID: 1940115712603993359}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2601404976481357856
 PrefabInstance:
@@ -123088,18 +123675,6 @@ PrefabInstance:
       value: Water
       objectReference: {fileID: 0}
     - target: {fileID: 8890254952260572858, guid: 704a672f44ff4f04b8c50a1ed9c387e8, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 8890254952260572858, guid: 704a672f44ff4f04b8c50a1ed9c387e8, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8890254952260572858, guid: 704a672f44ff4f04b8c50a1ed9c387e8, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 8890254952260572858, guid: 704a672f44ff4f04b8c50a1ed9c387e8, type: 3}
       propertyPath: m_LocalPosition.x
       value: 126
       objectReference: {fileID: 0}
@@ -123210,6 +123785,68 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 8202092436335789108, guid: 57c1a222be702b04db22cf204827dc75, type: 3}
   m_PrefabInstance: {fileID: 5702535096286114851}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6472244442492573751
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4476429667055792149}
+    m_Modifications:
+    - target: {fileID: 2806095546660740167, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_Name
+      value: Craft0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 149.69
+      objectReference: {fileID: 0}
+    - target: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 53.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 148.972
+      objectReference: {fileID: 0}
+    - target: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9982023
+      objectReference: {fileID: 0}
+    - target: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.05993492
+      objectReference: {fileID: 0}
+    - target: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -6.872
+      objectReference: {fileID: 0}
+    - target: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+--- !u!4 &1174069215461093289 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5303315924961703838, guid: 4ca5b74a9412b30458d4a50f3e1a3b65, type: 3}
+  m_PrefabInstance: {fileID: 6472244442492573751}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6910356930598205648
 PrefabInstance:

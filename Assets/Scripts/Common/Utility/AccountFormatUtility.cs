@@ -1,4 +1,8 @@
-﻿public class AccountFormatUtility
+﻿/// <summary>
+/// 两端共用的账号格式检查，只校验空值和长度，不承担身份认证。
+/// 要求用户名和密码都不为空 用户名5-12位 密码6-16位
+/// </summary>
+public class AccountFormatUtility
 {
     public static bool CheckName(string name)
     {

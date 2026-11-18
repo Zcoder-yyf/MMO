@@ -316,6 +316,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a847651ed68214741b597cd4fbe72a08, type: 3}
+--- !u!224 &649027919 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 1506173852396195317, guid: a847651ed68214741b597cd4fbe72a08, type: 3}
+  m_PrefabInstance: {fileID: 649027918}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &751938592
 GameObject:
   m_ObjectHideFlags: 0
@@ -381,6 +386,7 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 63162d308d8336947b596cb890d5a199, type: 3}
   - {fileID: 4900000, guid: 060400b7d8866334f994ed7e926e78b7, type: 3}
   - {fileID: 4900000, guid: d3b39728484c6a344ad83248fcf49dbd, type: 3}
+  - {fileID: 4900000, guid: 649ac04b27a857f478d97109e93cbd74, type: 3}
   hotUpdateDllNames:
   - Common.dll
   - HotUpdate.dll

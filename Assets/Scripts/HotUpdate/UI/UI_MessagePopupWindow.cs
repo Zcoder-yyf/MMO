@@ -3,21 +3,26 @@ using UnityEngine;
 using UnityEngine.UI;
 using Sirenix.OdinInspector;
 
+/// <summary>
+/// 短时消息提示：支持本地化键和直接文本，并由Popup动画结束事件关闭窗口。
+/// </summary>
 public class UI_MessagePopupWindow : UI_WindowBase
 {
-    [SerializeField] private Text messageText;
-    [SerializeField] private Image bglineImage;
-    [SerializeField] private Image iconImage;
-    [SerializeField] private new Animation animation;
-
+    [SerializeField]
+    private Text messageText;
+    [SerializeField]
+    private Image bglineImage;
+    [SerializeField]
+    private Image iconImage;
+    [SerializeField]
+    private new Animation animation;
     public void ShowMessageByLocalzaionKey(string localzationKey, Color color)
     {
-        string message = LocalizationSystem.GetContent<LocalizationStringData>(localzationKey,
-            LocalizationSystem.LanguageType).content;
+        LocalizationStringData data = LocalizationSystem.GetContent<LocalizationStringData>(localzationKey, LocalizationSystem.LanguageType);
+        string message = data == null ? localzationKey : data.content;
         ShowMessage(message, color);
     }
-    
-    
+
     public void ShowMessage(string message, Color color)
     {
         messageText.text = message;
@@ -26,7 +31,6 @@ public class UI_MessagePopupWindow : UI_WindowBase
         iconImage.color = color;
         animation.Play("Popup");
     }
-
 
     #region 动画事件
 
@@ -37,4 +41,5 @@ public class UI_MessagePopupWindow : UI_WindowBase
     }
 
     #endregion
+
 }

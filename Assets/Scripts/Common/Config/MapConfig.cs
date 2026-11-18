@@ -2,6 +2,9 @@ using System;
 using JKFrame;
 using UnityEngine;
 
+/// <summary>
+/// 描述地图分块与四叉树尺寸，并计算世界坐标对应地形资源索引的偏移。
+/// </summary>
 [CreateAssetMenu(menuName = "Config/MaoConfig")]
 public class MapConfig : ConfigBase
 {
@@ -11,13 +14,11 @@ public class MapConfig : ConfigBase
     public float terrainSize = 300f; //最小地形块的尺寸
     public float minQuadTreeNodeSize = 300; //四叉树节点允许分割的最小尺寸
     public float terrainMaxHeight = 200f; //地形的最高海拔高度 用来生成3d包围盒的y轴高度
-
     //当这个脚本第一次挂载 或者在面板上点击reset的时候调用
     private void Reset()
     {
         OnValidate();
     }
-    
 
     private void OnValidate()
     {
@@ -25,6 +26,5 @@ public class MapConfig : ConfigBase
         //例如12000 / 300 / 2 = 20 所以偏移量是 (-20, 20)
         //这昂就把以地图为中心的(0,0)的坐标系完美转换成了从左下角开始的(0, 0)二维数组索引
         terrainResKeyOffset = new Vector2Int((int)(mapSize.x / terrainSize / 2), (int)(mapSize.y / terrainSize / 2));
-        
     }
 }

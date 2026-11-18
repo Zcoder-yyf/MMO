@@ -1,0 +1,18 @@
+root = true
+
+# 仅约束项目自有脚本，不对第三方包和生成代码统一改写格式。
+[Assets/Scripts/**.cs]
+charset = utf-8
+indent_style = space
+indent_size = 4
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[Assets/Config/Editor/**.cs]
+charset = utf-8
+indent_style = space
+indent_size = 4
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true

@@ -2,29 +2,26 @@ using JKFrame;
 using MongoDB.Bson.Serialization.Attributes;
 using UnityEngine;
 
+/// <summary>
+/// 以账号为MongoDB主键聚合角色、背包和任务数据，保存时写入同一玩家文档。
+/// </summary>
 public class PlayerData
 {
-    [BsonId] 
+    [BsonId]
     public string name;
     public string password;
     public CharacterData characterData = new CharacterData();
-
-
-    public void Init(string name, string password, Vector3 position)
-    {
-        // 保存传进来的账号
-        this.name = name;
-
-        // 保存传进来的密码
-        this.password = password;
-
-        // 保存传进来的角色位置
-        this.characterData.position = position;
-    }
+    public BagData bagData = new BagData();
+    public TaskDatas taskDatas = new TaskDatas();
 }
 
+/// <summary>
+/// 角色的持久化状态；存档前由服务端控制器回填当前位置、生命值和装备。
+/// </summary>
 public class CharacterData
 {
     public Vector3 position;
     public float rotation_Y;
+    public string usedWeaponName;
+    public float hp;
 }

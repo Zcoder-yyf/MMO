@@ -1,6 +1,10 @@
 # MMO 学习工程
 
-Unity MMORPG 课程学习与复盘项目，用于在不同设备上保存、下载和继续学习。仓库保存当前工程源码和资源，不代表已完成全部课程功能。
+Unity MMORPG 课程学习与自主复盘项目。工程包含客户端、专用服务端、配置表和资源；当前实现范围及待确认问题以代码和 `Docs` 中的记录为准。
+
+## 阅读代码
+
+先看 [代码导读](Docs/代码导读.md)，再沿启动、网络实体、战斗、背包和任务链逐步阅读。脚本按职责添加了中文说明和 `#region`，序列化字段、网络协议和资源名称沿用现有设计。
 
 ## 环境
 
@@ -31,6 +35,8 @@ git lfs pull
 - 客户端和服务端分别运行。另一台设备上的服务地址、端口以及 Addressables 远程资源地址，需要按实际网络环境检查和配置。
 - 当前 Addressables 远程地址配置在 `Assets/AddressableAssetsData/AddressableAssetSettings.asset`；局域网地址不能直接作为另一套环境的可用地址。
 
+打包后的本地测试若使用 `127.0.0.1:8000` 资源地址，先运行 `Tools/LocalTest/Start-LocalResources.cmd` 并保持窗口打开，再启动服务端和客户端。这是静态资源服务，与游戏服务端、MongoDB 是三个不同的职责；编辑器使用现有源码与资源时不必照搬发布包的启动步骤。
+
 服务端使用 MongoDB：
 
 | 项目 | 当前代码配置 |
@@ -43,7 +49,7 @@ MongoDB 服务需要另外安装并启动。`localhost` 指运行服务端的设
 
 ## 构建菜单
 
-工程现有菜单定义在 `Assets/Editor/Scripts/BuildMenuItems.cs`：
+工程现有菜单定义在 `Assets/Config/Editor/Scripts/BuildMenuItems.cs`：
 
 | Unity 菜单 | 用途 |
 | --- | --- |

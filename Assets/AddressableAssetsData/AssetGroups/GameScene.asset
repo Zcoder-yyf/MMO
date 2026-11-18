@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: GameScene
+  m_EditorClassIdentifier: 
+  m_GroupName: GameScene
+  m_Data:
+    m_SerializedData: []
+  m_GUID: fa5063d728f59704a941469bb5c3d533
+  m_SerializeEntries:
+  - m_GUID: 0b27afd090178fa46852b7d2cbdfeb6f
+    m_Address: UI_GameSettingsWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 431c5d51a63b05147b17002e7ac3e7b8
+    m_Address: UI_PlayerInfoWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4449a97009564964083ce9d5df9ff71b
+    m_Address: UI_EmptySlot
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ce32f22c10d9b642b099a3b2e1f74ee
+    m_Address: UI_LoginWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 664aed2ce9280b24c9a6631b4fd8a2b0
+    m_Address: UI_InterationMenuWindowItem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66a3ea7ec28abda4fb70fb8fa6f0858a
+    m_Address: UI_BagWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b109bbc4765671488ee0c75ef1d9c91
+    m_Address: UI_ShopWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 759c89e54a47f1941bd8baaaab56e3db
+    m_Address: UI_WeaponSlot
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7d3f3599d1c249c4c96d1dbf7f24203c
+    m_Address: UI_InterationMenuWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88de3f79f2e3c3449b44bd2ed2c47dc9
+    m_Address: UI_ItemInfoPopupWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 988e5d5f96149514c90910691a20a1cc
+    m_Address: UI_TaskWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9935f3583beb205458bf2e9e43ab6e45
+    m_Address: UI_MessagePopupWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c5797f989330e945975c32549e2643e
+    m_Address: UI_ChatWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a43fdce3c9249f943a83abdb508396e5
+    m_Address: PlayerFloatInfo
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b04a74f6ae1e2af44919a2b539f2e898
+    m_Address: NPCFloatInfo
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c649873dd64fb9245a53261cdf6768c8
+    m_Address: UI_ShortcutBarWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c97f4151f85fd484893866e23e07bf20
+    m_Address: ClientOnGameScene
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d155172a1acd8c345b286dd86ef25030
+    m_Address: UI_DialogWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7c8dd7135483d345b14f236c0d4b894
+    m_Address: UI_ConsumableSlot
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc819e2cd632a494caa8818a90da53ba
+    m_Address: UI_CraftWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edb9d2c17370c64408b84a18895516c6
+    m_Address: MonsterFloatInfo
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef16378bac2e8b8439d8c6d14029ffe8
+    m_Address: UI_TaskWindowItem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f17f6adb939ea9e4c982eb79ca7b2aee
+    m_Address: UI_MaterialSlot
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f655013f82b4fa04a94923fe840773ae
+    m_Address: UI_ChatWindowItem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4547b3f952794290b07653e4296a737f
+    m_Address: UI_TaskGuiderWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e341baeb3c2a41e1b7f878f87306c4c0
+    m_Address: UI_TaskGuiderWindowItem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: ed29c56940ae9934bab666325058a4f7, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: e73182bbfd054ac40b4259ef5d323697, type: 2}
+    - {fileID: 11400000, guid: acb3a72a61b73f34298c52f638b92e40, type: 2}

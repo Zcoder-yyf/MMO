@@ -45,7 +45,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1fcdfa6c2b455614d9bb90730201b604, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  networkManagerPrefab: {fileID: 6258063624541824526, guid: 23dd605dadf4a8e4d9c3ba9769f2d2c6, type: 3}
+  config: {fileID: 11400000, guid: 893306dfb63520c489927d8d0c2a23f5, type: 2}
 --- !u!1001 &7116176657735996494
 PrefabInstance:
   m_ObjectHideFlags: 0

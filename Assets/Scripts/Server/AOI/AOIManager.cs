@@ -1,66 +1,34 @@
-using System;
 using System.Collections.Generic;
 using JKFrame;
 using Unity.Netcode;
 using UnityEngine;
-using Common.Utility;
 
+/// <summary>
+/// 按地图格维护玩家与服务端对象的视野，控制网络实体向哪些客户端同步。
+/// </summary>
 public class AOIManager : SingletonMono<AOIManager>
 {
     private readonly static Vector2Int defaultCoord; //表示一个无效的初始坐标
-    [SerializeField] private float chunkSize = 50; //每个格子的大小
-    [SerializeField] private int visualChunkRange = 1; //视野半径 正好是一圈九宫格
-
+    [SerializeField]
+    private float chunkSize = 50; //每个格子的大小
+    [SerializeField]
+    private int visualChunkRange = 1; //视野半径 正好是一圈九宫格
     //格子坐标 和客户端ID集合
     private Dictionary<Vector2Int, HashSet<ulong>> chunkClientDic = new Dictionary<Vector2Int, HashSet<ulong>>();
-
     //格子坐标 网络对象集合
-    private Dictionary<Vector2Int, HashSet<NetworkObject>> chunkServerObjectDic =
-        new Dictionary<Vector2Int, HashSet<NetworkObject>>();
-
+    private Dictionary<Vector2Int, HashSet<NetworkObject>> chunkServerObjectDic = new Dictionary<Vector2Int, HashSet<NetworkObject>>();
     static AOIManager()
     {
         defaultCoord = new Vector2Int(int.MinValue, int.MinValue);
     }
 
-    // 复盘起点：坐标算法暂时保留在管理器内，后续再迁入 AOIUtility。
-    
+    public Vector2Int GetCoordByWorldPosition(Vector3 worldPosition)
+    {
+        return new Vector2Int(Mathf.FloorToInt(worldPosition.x / chunkSize), Mathf.FloorToInt(worldPosition.z / chunkSize));
+    }
 
     public void Init()
     {
-        AOIUtility.Init(chunkSize);
-        EventSystem.AddTypeEventListener<AOIAddPlayerEvent>(OnAOIAddPlayerEvent);
-        EventSystem.AddTypeEventListener<AOIUpdatePlayerCoordEvent>(OnAOIUpdatePlayerCoordEvent);
-        EventSystem.AddTypeEventListener<AOIRemovePlayerEvent>(OnAOIRemovePlayerEvent);
-    }
-    
-   
-
-    private void OnDestroy()
-    {
-        EventSystem.RemoveTypeEventListener<AOIAddPlayerEvent>(
-            OnAOIAddPlayerEvent);
-
-        EventSystem.RemoveTypeEventListener<AOIUpdatePlayerCoordEvent>(
-            OnAOIUpdatePlayerCoordEvent);
-
-        EventSystem.RemoveTypeEventListener<AOIRemovePlayerEvent>(
-            OnAOIRemovePlayerEvent);
-    }
-
-    private void OnAOIAddPlayerEvent(AOIAddPlayerEvent arg)
-    {
-        InitClient(arg.player.OwnerClientId, arg.coord);
-    }
-    
-    private void OnAOIUpdatePlayerCoordEvent(AOIUpdatePlayerCoordEvent arg)
-    {
-        UpdateClientChunkCoord(arg.player.OwnerClientId, arg.oldCoord, arg.newCoord);
-    }
-
-    private void OnAOIRemovePlayerEvent(AOIRemovePlayerEvent arg)
-    {
-        RemoveClient(arg.player.OwnerClientId, arg.coord);
     }
 
     #region Client
@@ -74,10 +42,10 @@ public class AOIManager : SingletonMono<AOIManager>
     //更新玩家在AOI地图块上的坐标
     public void UpdateClientChunkCoord(ulong clientID, Vector2Int oldCoord, Vector2Int newCoord)
     {
-        if (oldCoord == newCoord) return;
+        if (oldCoord == newCoord)
+            return;
         //从旧的地图块中移除
         RemoveClient(clientID, oldCoord);
-
         if (Vector2Int.Distance(oldCoord, newCoord) > 1.5f) //超过单个格子的极限距离 所以属于传送
         {
             for (int x = -visualChunkRange; x <= visualChunkRange; x++)
@@ -147,6 +115,7 @@ public class AOIManager : SingletonMono<AOIManager>
             newCoordClientIDs = ResSystem.GetOrNew<HashSet<ulong>>();
             chunkClientDic.Add(newCoord, newCoordClientIDs);
         }
+
         newCoordClientIDs.Add(clientID);
     }
 
@@ -224,18 +193,20 @@ public class AOIManager : SingletonMono<AOIManager>
     //这是玩家间双向视野的核心。它会提取玩家 A 和 B 名下的所有网络实体，互相调用 NetworkShow 强行将对象数据下发给对方客户端进行渲染。
     private void ClientMutualShow(ulong clientA, ulong clientB)
     {
-        if (clientA == clientB) return;
-        if (NetManager.Instance.SpawnManager.OwnershipToObjectsTable.TryGetValue(clientA, out Dictionary<ulong, NetworkObject> aNetWorkObjectDic) &&
-            NetManager.Instance.SpawnManager.OwnershipToObjectsTable.TryGetValue(clientB, out Dictionary<ulong, NetworkObject> bNetWorkObjectDic))
+        if (clientA == clientB)
+            return;
+        if (NetManager.Instance.SpawnManager.OwnershipToObjectsTable.TryGetValue(clientA, out Dictionary<ulong, NetworkObject> aNetWorkObjectDic) && NetManager.Instance.SpawnManager.OwnershipToObjectsTable.TryGetValue(clientB, out Dictionary<ulong, NetworkObject> bNetWorkObjectDic))
         {
             foreach (NetworkObject aItem in aNetWorkObjectDic.Values)
             {
-                if (!aItem.IsNetworkVisibleTo(clientB)) aItem.NetworkShow(clientB);
+                if (!aItem.IsNetworkVisibleTo(clientB))
+                    aItem.NetworkShow(clientB);
             }
 
             foreach (NetworkObject bItem in bNetWorkObjectDic.Values)
             {
-                if (!bItem.IsNetworkVisibleTo(clientA)) bItem.NetworkShow(clientA);
+                if (!bItem.IsNetworkVisibleTo(clientA))
+                    bItem.NetworkShow(clientA);
             }
         }
     }
@@ -243,24 +214,26 @@ public class AOIManager : SingletonMono<AOIManager>
     //逻辑相对应，通过相互调用 NetworkHide 截断数据同步，并在对方客户端触发销毁流程，达到节省两端渲染和网络性能的目的。
     private void ClientMutualHide(ulong clientA, ulong clientB)
     {
-        if (clientA == clientB) return;
-        if (NetManager.Instance.SpawnManager.OwnershipToObjectsTable.TryGetValue(clientA, out Dictionary<ulong, NetworkObject> aNetWorkObjectDic) &&
-            NetManager.Instance.SpawnManager.OwnershipToObjectsTable.TryGetValue(clientB, out Dictionary<ulong, NetworkObject> bNetWorkObjectDic))
+        if (clientA == clientB)
+            return;
+        if (NetManager.Instance.SpawnManager.OwnershipToObjectsTable.TryGetValue(clientA, out Dictionary<ulong, NetworkObject> aNetWorkObjectDic) && NetManager.Instance.SpawnManager.OwnershipToObjectsTable.TryGetValue(clientB, out Dictionary<ulong, NetworkObject> bNetWorkObjectDic))
         {
             foreach (NetworkObject aItem in aNetWorkObjectDic.Values)
             {
-                if (aItem.IsNetworkVisibleTo(clientB)) aItem.NetworkHide(clientB);
+                if (aItem.IsNetworkVisibleTo(clientB))
+                    aItem.NetworkHide(clientB);
             }
 
             foreach (NetworkObject bItem in bNetWorkObjectDic.Values)
             {
-                if (bItem.IsNetworkVisibleTo(clientA)) bItem.NetworkHide(clientA);
+                if (bItem.IsNetworkVisibleTo(clientA))
+                    bItem.NetworkHide(clientA);
             }
         }
     }
 
     //利用哈希表高效的删除特性，将玩家迅速移出旧网格的名单。当网格人数归零时，立即将清空后的集合推回对象池
-    private void RemoveClient(ulong clientID, Vector2Int coord)
+    public void RemoveClient(ulong clientID, Vector2Int coord)
     {
         if (chunkClientDic.TryGetValue(coord, out HashSet<ulong> clientIDs))
         {
@@ -283,9 +256,9 @@ public class AOIManager : SingletonMono<AOIManager>
 
     public void UpdateServerObjectChunkCoord(NetworkObject serverObject, Vector2Int oldCoord, Vector2Int newCoord)
     {
-        if (oldCoord == newCoord) return;
+        if (oldCoord == newCoord)
+            return;
         RemoveServerObject(serverObject, oldCoord);
-
         if (Vector2Int.Distance(oldCoord, newCoord) > 1.5f) //超过单个格子移动的极限距离 所以是传送性质的位移
         {
             for (int x = -visualChunkRange; x <= visualChunkRange; x++)
@@ -355,6 +328,7 @@ public class AOIManager : SingletonMono<AOIManager>
             newCoordServerObjects = ResSystem.GetOrNew<HashSet<NetworkObject>>();
             chunkServerObjectDic.Add(newCoord, newCoordServerObjects);
         }
+
         newCoordServerObjects.Add(serverObject);
     }
 
@@ -396,7 +370,7 @@ public class AOIManager : SingletonMono<AOIManager>
         }
     }
 
-    private void RemoveServerObject(NetworkObject serverObject, Vector2Int chunkCoord)
+    public void RemoveServerObject(NetworkObject serverObject, Vector2Int chunkCoord)
     {
         if (chunkServerObjectDic.TryGetValue(chunkCoord, out HashSet<NetworkObject> serverObjects))
         {
@@ -410,5 +384,4 @@ public class AOIManager : SingletonMono<AOIManager>
 
     #endregion
 
-   
 }

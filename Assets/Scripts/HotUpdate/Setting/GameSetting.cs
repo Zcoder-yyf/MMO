@@ -1,5 +1,8 @@
 ﻿using System;
 
+/// <summary>
+/// 客户端本地设置：保存记住账号选项及音乐、音效音量，由SaveSystem持久化。
+/// </summary>
 [Serializable]
 public class GameSetting
 {
